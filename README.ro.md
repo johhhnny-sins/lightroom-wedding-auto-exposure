@@ -79,7 +79,7 @@ Eroarea medie de expunere, în EV. Aparatul notează doar că s-a declanșat un 
 
 ## Comparație cu Aftershoot
 
-Le-am testat pe amândouă la mai multe nunți. La expunere și temperatură, **al meu mi s-a părut mai fiabil**, pentru că învață lumina nunții pe care o editezi. E experiența mea de fotograf, nu un test independent.
+Am testat Aftershoot și o versiune anterioară a acestui plugin la mai multe nunți. La expunere și temperatură, **al meu mi s-a părut mai fiabil**, pentru că învață lumina nunții pe care o editezi. E experiența mea de fotograf, nu un test independent.
 
 |  | Acest plugin | Aftershoot Edit |
 |---|---|---|

@@ -79,7 +79,7 @@ Erreur moyenne d’exposition, en EV. L’appareil indique seulement qu’un fla
 
 ## Comparaison avec Aftershoot
 
-J’ai testé les deux sur plusieurs mariages. Pour l’exposition et la balance des blancs, **j’ai trouvé le mien plus fiable**, car il apprend la lumière du mariage en cours. C’est mon expérience de photographe, pas un test indépendant.
+J’ai testé Aftershoot et une version antérieure de ce plug-in sur plusieurs mariages. Pour l’exposition et la balance des blancs, **j’ai trouvé le mien plus fiable**, car il apprend la lumière du mariage en cours. C’est mon expérience de photographe, pas un test indépendant.
 
 |  | Ce plug-in | Aftershoot Edit |
 |---|---|---|

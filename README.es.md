@@ -79,7 +79,7 @@ Error medio de exposición, en EV. La cámara solo registra que se disparó un f
 
 ## Comparación con Aftershoot
 
-Probé ambos en varias bodas. En exposición y balance de blancos, **el mío me resultó más fiable**, porque aprende la luz de la boda que estás editando. Es mi experiencia como fotógrafo, no una prueba independiente.
+Probé Aftershoot y una versión anterior de este plug-in en varias bodas. En exposición y balance de blancos, **el mío me resultó más fiable**, porque aprende la luz de la boda que estás editando. Es mi experiencia como fotógrafo, no una prueba independiente.
 
 |  | Este plug-in | Aftershoot Edit |
 |---|---|---|

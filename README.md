@@ -79,7 +79,7 @@ Average exposure error, in EV. The camera only records that a flash fired, not h
 
 ## Compared with Aftershoot
 
-I tested both on several weddings. For exposure and white balance, **I found mine more reliable**, because it learns the light of the wedding you are editing. That is my experience as a photographer, not an independent benchmark.
+I tested Aftershoot and an earlier version of this plug-in on several weddings. For exposure and white balance, **I found mine more reliable**, because it learns the light of the wedding you are editing. That is my experience as a photographer, not an independent benchmark.
 
 |  | This plug-in | Aftershoot Edit |
 |---|---|---|
