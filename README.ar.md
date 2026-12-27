@@ -18,7 +18,6 @@
 <a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/%D8%A7%D8%AF%D8%B9%D9%85%D9%86%D9%8A_%D8%A8%D9%81%D9%86%D8%AC%D8%A7%D9%86_%D9%82%D9%87%D9%88%D8%A9-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="ادعمني بفنجان قهوة" height="46"></a>
 </p>
 
-> [!NOTE]
 > **إصدار أولي (0.1).** جرّبها أولًا على بضع صور. يمكن التراجع عن كل تغيير.
 
 ## كيف تعمل
