@@ -1,0 +1,13 @@
+Wedding Auto Exposure
+Licensed under the MIT License (see LICENSE).
+
+Ideas: learning from the edited photos of the same shoot, and letting photos close in time and content follow each other,
+were studied in Calotype (https://github.com/tobiashaas/Calotype, Apache License 2.0). No code was copied.
+
+The download also contains these projects, each under its own license:
+  Python     PSF License            https://www.python.org
+  NumPy      BSD 3-Clause           https://numpy.org
+  rawpy      MIT                    https://github.com/letmaik/rawpy
+  LibRaw     LGPL 2.1 or CDDL 1.0   https://www.libraw.org
+  ExifRead   BSD 3-Clause           https://github.com/ianare/exif-py
+  PyInstaller bootloader            GPL 2.0 with an exception that allows any use   https://pyinstaller.org

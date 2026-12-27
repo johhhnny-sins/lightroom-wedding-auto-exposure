@@ -1,0 +1,83 @@
+<h1 align="center">Lightroom Classic के लिए Wedding Auto Exposure</h1>
+
+<p align="center"><img src="images/banner.svg" alt="Lightroom Classic के लिए Wedding Auto Exposure" width="100%"></p>
+
+<div align="center">
+
+[English](README.md) · [中文](README.zh-CN.md) · **हिन्दी** · [Español](README.es.md) · [العربية](README.ar.md) · [Français](README.fr.md) · [日本語](README.ja.md) · [한국어](README.ko.md) · [Română](README.ro.md)
+
+</div>
+
+मुफ़्त प्लग-इन, जो शादी की आपकी एडिट की हुई फ़ोटो से **एक्सपोज़र और व्हाइट बैलेंस** सीखता है और उन्हें बाकी फ़ोटो पर लगाता है। RAW और DNG पर काम करता है, आपके PC पर चलता है और कुछ भी अपलोड नहीं करता।
+
+<p align="center">
+<a href="../../releases/latest/download/WeddingAutoExposure.zip"><img src="https://img.shields.io/badge/Windows_%E0%A4%95%E0%A5%87_%E0%A4%B2%E0%A4%BF%E0%A4%8F_%E0%A4%A1%E0%A4%BE%E0%A4%89%E0%A4%A8%E0%A4%B2%E0%A5%8B%E0%A4%A1_%E0%A4%95%E0%A4%B0%E0%A5%87%E0%A4%82_%28ZIP%29-9A6420?style=for-the-badge&logo=windows&logoColor=white" alt="Windows के लिए डाउनलोड करें (ZIP)" height="46"></a>
+&nbsp;
+<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/%E0%A4%AE%E0%A5%81%E0%A4%9D%E0%A5%87_%E0%A4%8F%E0%A4%95_%E0%A4%95%E0%A5%89%E0%A4%AB%E0%A4%BC%E0%A5%80_%E0%A4%AA%E0%A4%BF%E0%A4%B2%E0%A4%BE%E0%A4%8F%E0%A4%81-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="मुझे एक कॉफ़ी पिलाएँ" height="46"></a>
+</p>
+
+> [!NOTE]
+> **शुरुआती संस्करण (0.1)।** पहले कुछ फ़ोटो पर आज़माएँ। हर बदलाव वापस लिया जा सकता है।
+
+## यह कैसे काम करता है
+
+![1. Edit 2. Learn 3. Apply](images/steps.svg)
+
+## इंस्टॉल करें
+
+1. ZIP डाउनलोड करके ऐसे फ़ोल्डर में निकालें जिसे आप बाद में न हटाएँ, जैसे `Documents`।
+2. Lightroom Classic में **File → Plug-in Manager → Add** खोलें और `WeddingAutoExposure.lrplugin` फ़ोल्डर चुनें।
+3. मेनू अंग्रेज़ी में हैं। डायलॉग अंग्रेज़ी और रोमानियाई में उपलब्ध हैं।
+
+## उपयोग
+
+1. दिन के हर हिस्से से लगभग **50 फ़ोटो** एडिट करें: तैयारी, रस्में, आउटडोर, भोजन, डांस। कम से कम 10।
+2. उन्हें चुनें और **Library → Plug-in Extras → Learn from this wedding** चलाएँ। यह बताता है कि अनदेखी फ़ोटो पर कितनी गलती होती है।
+3. पूरी शादी चुनें और **Apply exposure and white balance** चलाएँ। आपकी एडिट की हुई फ़ोटो छोड़ दी जाती हैं।
+4. नतीजा देखें, जो पसंद न आए उसे ठीक करें, फिर दोबारा Learn और Apply चलाएँ। नतीजा और करीब आएगा।
+5. पसंद नहीं आया? **Undo on selected photos** पुराने मान लौटा देता है। पहले बदलाव से पहले हर फ़ोटो का स्नैपशॉट भी बनता है।
+
+## नतीजे
+
+![0.65 → 0.42 → 0.33 → 0.32 → 0.29 → 0.27 EV](images/results.svg)
+
+50 फ़ोटो से सीखने पर औसत एक्सपोज़र त्रुटि **0.65 EV से घटकर 0.29 EV** हुई, और 64% फ़ोटो अंतिम एडिट से 0.3 EV के भीतर रहीं।
+
+व्हाइट बैलेंस केवल उसी शादी से सीखा जाता है, क्योंकि सामान्य नियम से मदद नहीं मिली। 50 फ़ोटो से औसत त्रुटि As Shot की तुलना में 28% घटी। जिस रोशनी को आपने कभी ठीक नहीं किया, उसकी फ़ोटो As Shot रहती हैं।
+
+## क्या जाँचा गया है
+
+| | |
+|---|---|
+| अनुमान | 8 शादियों की 1,659 एडिट की हुई फ़ोटो, एक फ़ोटोग्राफ़र, Nikon कैमरे। आपकी शैली और कैमरे से नतीजा अलग हो सकता है। |
+| Windows इंजन | असली DNG फ़ाइलों पर Learn और Apply, पहली बार लगभग 0.3 सेकंड प्रति फ़ोटो |
+| मेनू, डायलॉग, Undo | नकली Lightroom के साथ स्वचालित परीक्षण। **असली Lightroom Classic में अभी नहीं चलाया गया।** |
+| Mac | जाँचा नहीं गया। Python और सोर्स से इंस्टॉल करना ज़रूरी है। |
+
+## ध्यान रखें
+
+- यह केवल Exposure, Temperature और Tint बदलता है। बाकी एडिट वैसी ही रहती है।
+- यह आपकी नज़र की जगह नहीं लेता: सिल्हूट और कलात्मक फ़ोटो खुद जाँचें।
+- JPEG और गैर-Bayer सेंसर की RAW फ़ाइलें, जैसे Fujifilm X-Trans, छोड़ दी जाती हैं।
+- सीखी हुई जानकारी `%APPDATA%\WeddingAutoExposure` में रहती है। प्लग-इन अपडेट करने से यह नहीं मिटती।
+- `engine.exe` पर डिजिटल हस्ताक्षर नहीं है, इसलिए Windows चेतावनी दिखा सकता है। आप यहाँ कोड पढ़ सकते हैं या खुद बना सकते हैं।
+
+## सोर्स से इंस्टॉल करें
+
+Python 3.12 या नया चाहिए।
+
+```powershell
+git clone https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure
+cd lightroom-wedding-auto-exposure
+powershell -ExecutionPolicy Bypass -File build.ps1
+```
+
+→ `build\zip\WeddingAutoExposure.lrplugin`
+
+## योगदान
+
+[issue](../../issues) में अपना कैमरा, Lightroom का संस्करण और Learn के बाद दिखने वाले दोनों EV मान बताएँ। कृपया ग्राहकों की फ़ोटो पोस्ट न करें।
+
+## लाइसेंस
+
+[MIT](LICENSE)। कुछ विचार [Calotype](https://github.com/tobiashaas/Calotype) से लिए गए हैं; देखें [NOTICE](NOTICE)। स्वतंत्र प्रोजेक्ट, Adobe से कोई संबंध नहीं।

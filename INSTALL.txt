@@ -1,0 +1,9 @@
+Wedding Auto Exposure for Lightroom Classic
+
+1. Keep this folder somewhere it can stay.
+2. Lightroom Classic: File > Plug-in Manager > Add, then choose WeddingAutoExposure.lrplugin.
+3. Edit about 50 photos of a wedding, select them, then Library > Plug-in Extras > Learn from this wedding.
+4. Select the whole wedding, then Apply exposure and white balance.
+Undo on selected photos brings the earlier values back.
+
+Help, code and donations: https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure
