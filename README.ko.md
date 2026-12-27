@@ -83,7 +83,7 @@ ZIP에는 `wae.exe`도 들어 있습니다. RAW 옆의 `.xmp` 파일에서 보�
 
 |  | 이 플러그인 | Aftershoot Edit |
 |---|---|---|
-| **가격** | 무료, 오픈 소스 | 월 30달러부터 |
+| **가격** | 무료, 코드 공개 | 월 30달러부터 |
 | **스타일 학습에 필요한 사진** | 현재 결혼식의 10장, 가능하면 50장 | 최소 2,500장, 가능하면 5,000장 |
 | **조정 항목** | 노출, 색온도, 색조 | 전체 보정과 자르기, 수평 맞춤, 마스크 |
 | **셀렉과 리터칭** | 없음 | 있음(다른 요금제) |
@@ -129,4 +129,4 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 ## 라이선스
 
-[MIT](LICENSE). 일부 아이디어는 [Calotype](https://github.com/tobiashaas/Calotype)에서 얻었습니다([NOTICE](NOTICE)). Adobe와 관련 없는 독립 프로젝트입니다.
+[PolyForm Noncommercial 1.0.0](LICENSE). 본인의 유료 사진·영상 작업을 포함해 무료로 사용할 수 있습니다. 판매, 서비스 제공 또는 상용 제품에 포함하려면 먼저 [issue](../../issues)로 문의해 주세요. 일부 아이디어는 [Calotype](https://github.com/tobiashaas/Calotype)에서 얻었습니다([NOTICE](NOTICE)). Adobe와 관련 없는 독립 프로젝트입니다.

@@ -83,7 +83,7 @@ J’ai testé Aftershoot et une version antérieure de ce plug-in sur plusieurs 
 
 |  | Ce plug-in | Aftershoot Edit |
 |---|---|---|
-| **Prix** | Gratuit, open source | À partir de 30 $ par mois |
+| **Prix** | Gratuit, code fourni | À partir de 30 $ par mois |
 | **Photos pour apprendre votre style** | 10, idéalement 50, du mariage en cours | Au moins 2 500, idéalement 5 000 |
 | **Ce qui est réglé** | Exposition, température, teinte | Retouche complète, plus recadrage, redressement et masques |
 | **Tri et retouche beauté** | Non | Oui, dans d’autres formules |
@@ -129,4 +129,4 @@ Indiquez dans une [issue](../../issues) votre boîtier, votre version de Lightro
 
 ## Licence
 
-[MIT](LICENSE). Certaines idées viennent de [Calotype](https://github.com/tobiashaas/Calotype) ; voir [NOTICE](NOTICE). Projet indépendant, sans lien avec Adobe.
+[PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, y compris pour vos propres prestations photo et vidéo payantes. Pour le vendre, le proposer comme service ou l’intégrer à un produit commercial, demandez d’abord dans une [issue](../../issues). Certaines idées viennent de [Calotype](https://github.com/tobiashaas/Calotype) ; voir [NOTICE](NOTICE). Projet indépendant, sans lien avec Adobe.

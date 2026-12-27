@@ -83,7 +83,7 @@ I tested Aftershoot and an earlier version of this plug-in on several weddings. 
 
 |  | This plug-in | Aftershoot Edit |
 |---|---|---|
-| **Price** | Free, open source | From $30 a month |
+| **Price** | Free, code included | From $30 a month |
 | **Photos needed to learn your style** | 10, ideally 50, from the current wedding | At least 2,500, ideally 5,000 |
 | **What it adjusts** | Exposure, temperature, tint | A full edit, plus crop, straighten and masks |
 | **Culling and retouching** | No | Yes, in other plans |
@@ -129,4 +129,4 @@ Tell me in an [issue](../../issues) which camera and Lightroom version you use, 
 
 ## License
 
-[MIT](LICENSE). Some ideas come from [Calotype](https://github.com/tobiashaas/Calotype); see [NOTICE](NOTICE). Independent project, not affiliated with Adobe.
+[PolyForm Noncommercial 1.0.0](LICENSE). Free, including for your own paid photo and video work. To sell it, offer it as a service or build it into a commercial product, ask first in an [issue](../../issues). Some ideas come from [Calotype](https://github.com/tobiashaas/Calotype); see [NOTICE](NOTICE). Independent project, not affiliated with Adobe.

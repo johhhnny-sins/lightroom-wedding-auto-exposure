@@ -83,7 +83,7 @@ Am testat Aftershoot și o versiune anterioară a acestui plugin la mai multe nu
 
 |  | Acest plugin | Aftershoot Edit |
 |---|---|---|
-| **Preț** | Gratuit, open source | De la 30 $ pe lună |
+| **Preț** | Gratuit, cu codul inclus | De la 30 $ pe lună |
 | **Poze necesare ca să-ți învețe stilul** | 10, ideal 50, din nunta curentă | Minimum 2.500, ideal 5.000 |
 | **Ce reglează** | Expunere, temperatură, tentă | Editare completă, plus crop, îndreptare și măști |
 | **Selecție și retuș** | Nu | Da, în alte abonamente |
@@ -129,4 +129,4 @@ Scrie într-un [issue](../../issues) ce aparat și ce versiune de Lightroom ai, 
 
 ## Licență
 
-[MIT](LICENSE). Câteva idei vin din [Calotype](https://github.com/tobiashaas/Calotype); vezi [NOTICE](NOTICE). Proiect independent, fără legătură cu Adobe.
+[PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, inclusiv pentru ședințele tale foto și video plătite. Dacă vrei să îl vinzi, să îl oferi ca serviciu sau să îl incluzi într-un produs comercial, anunță întâi printr-un [issue](../../issues). Câteva idei vin din [Calotype](https://github.com/tobiashaas/Calotype); vezi [NOTICE](NOTICE). Proiect independent, fără legătură cu Adobe.

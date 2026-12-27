@@ -83,7 +83,7 @@ ZIP 中还有 `wae.exe`。它从 RAW 旁边的 `.xmp` 文件读取你的修图�
 
 |  | 本插件 | Aftershoot Edit |
 |---|---|---|
-| **价格** | 免费、开源 | 每月 30 美元起 |
+| **价格** | 免费、代码公开 | 每月 30 美元起 |
 | **学习你的风格所需照片** | 当前婚礼的 10 张，最好 50 张 | 至少 2,500 张，最好 5,000 张 |
 | **调整内容** | 曝光、色温、色调 | 完整修图，以及裁剪、拉直和蒙版 |
 | **选片和人像修饰** | 无 | 有，属于其他套餐 |
@@ -129,4 +129,4 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 ## 许可证
 
-[MIT](LICENSE)。部分思路来自 [Calotype](https://github.com/tobiashaas/Calotype)，详见 [NOTICE](NOTICE)。独立项目，与 Adobe 无关。
+[PolyForm Noncommercial 1.0.0](LICENSE)。免费使用，包括用于你自己的付费摄影和摄像工作。如需出售、作为服务提供或集成到商业产品中，请先通过 [issue](../../issues) 联系。部分思路来自 [Calotype](https://github.com/tobiashaas/Calotype)，详见 [NOTICE](NOTICE)。独立项目，与 Adobe 无关。
