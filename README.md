@@ -37,6 +37,26 @@ A free plug-in that learns **exposure and white balance** from the photos you al
 4. Go through the result. Correct what you do not like, then Learn and Apply again: it gets closer.
 5. Not happy? **Undo on selected photos** brings back your earlier values. Each photo also gets a snapshot before the first change.
 
+## Without the plug-in: command line and XMP
+
+The ZIP also contains `wae.exe`. It reads your edits from the `.xmp` files next to the RAW files and writes the new values there. The RAW files are never changed.
+
+1. In Lightroom, give your edited photos a colour label, for example Red. Select the whole wedding and press **Ctrl+S** to save the XMP files.
+2. Open PowerShell in the folder `WeddingAutoExposure.lrplugin\engine` and run:
+
+   ```powershell
+   .\wae.exe learn "D:\Weddings\June 14" --label Red
+   .\wae.exe apply "D:\Weddings\June 14" --dry-run
+   .\wae.exe apply "D:\Weddings\June 14"
+   .\wae.exe undo  "D:\Weddings\June 14"
+   ```
+
+3. In Lightroom, select the photos, then **Metadata → Read Metadata from Files**.
+
+- `--label` must match the label text in your Lightroom. Without it, every photo with changed exposure or white balance is learned from.
+- DNG files are skipped, because they keep their settings inside the file. Use the plug-in for those.
+- Save the XMP files before Apply. A photo without one gets a new file with only these values, and reading it can replace other settings from your catalog.
+
 ## Results
 
 ![0.65 → 0.42 → 0.33 → 0.32 → 0.29 → 0.27 EV](images/results.svg)
@@ -45,6 +65,34 @@ With 50 learned photos, the average exposure error fell from **0.65 EV to 0.29 E
 
 White balance is learned only from the same wedding, because a general rule did not help. With 50 photos, its average error fell by 28% compared with As Shot. Photos in light you never corrected stay As Shot.
 
+## Made for weddings and christenings
+
+Orthodox and Catholic ceremonies, dark churches, window light, outdoors, dinner and dance floor, with no speedlight, one or several. You show it a few photos from each light and it follows them.
+
+| Light | Photos | Untouched | After 50 photos |
+|---|--:|--:|--:|
+| With speedlight | 960 | 0.77 | **0.27** |
+| Without speedlight | 699 | 0.50 | **0.30** |
+| Christening × 2 | 340 | 0.95 | **0.29** |
+
+Average exposure error, in EV. The camera only records that a flash fired, not how many.
+
+## Compared with Aftershoot
+
+I tested both on several weddings. For exposure and white balance, **I found mine more reliable**, because it learns the light of the wedding you are editing. That is my experience as a photographer, not an independent benchmark.
+
+|  | This plug-in | Aftershoot Edit |
+|---|---|---|
+| **Price** | Free, open source | From $30 a month |
+| **Photos needed to learn your style** | 10, ideally 50, from the current wedding | At least 2,500, ideally 5,000 |
+| **What it adjusts** | Exposure, temperature, tint | A full edit, plus crop, straighten and masks |
+| **Culling and retouching** | No | Yes, in other plans |
+| **Works with** | Lightroom Classic, or XMP files | Lightroom, Capture One and others |
+| **System** | Windows; Mac not tested | Windows and Mac |
+| **Photos stay on your computer** | Yes | Yes |
+
+Choose Aftershoot if you want culling, retouching or a complete edit in one app. Aftershoot details come from its [pricing](https://aftershoot.com/pricing/) and [help](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile) pages, checked on 27 December 2026.
+
 ## What has been tested
 
 | | |
@@ -52,6 +100,7 @@ White balance is learned only from the same wedding, because a general rule did 
 | Prediction | 1,659 edited photos from 8 weddings, one photographer, Nikon cameras. Your style and camera may give other results. |
 | Windows engine | Learn and Apply on real DNG files, about 0.3 seconds per photo the first time |
 | Menus, dialogs, Undo | Automatic tests with a simulated Lightroom. **Not yet run in the real Lightroom Classic.** |
+| Command line | Learn, Apply and Undo on 62 real NEF files with XMP. **Reading the result back in Lightroom is not tested yet.** |
 | Mac | Not tested. It needs Python and an install from source. |
 
 ## Good to know

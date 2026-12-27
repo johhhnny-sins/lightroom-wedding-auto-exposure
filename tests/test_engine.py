@@ -59,6 +59,14 @@ def test_as_shot_photographer_is_left_alone():
     assert style.white_balance([photo(r, 90)], learned) == [None]
 
 
+def test_as_shot_counts_without_a_temperature():
+    r = random.Random(9)                                  # sidecars leave the temperature out when it is As Shot
+    learned = [dict(edited(photo(r, i * 60)), user_kelvin=None) for i in range(20)]
+    learned += [dict(edited(photo(r, i * 60)), as_shot=False, user_kelvin=4000) for i in range(2)]
+    wb = style.white_balance([photo(r, i * 60) for i in range(20)], learned)
+    assert all(w is None or w[0] > 4500 for w in wb), wb
+
+
 def test_weddings_are_kept_apart():
     r = random.Random(5)
     day = 86400

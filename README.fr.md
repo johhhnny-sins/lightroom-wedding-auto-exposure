@@ -37,6 +37,26 @@ Un plug-in gratuit qui apprend **l’exposition et la balance des blancs** à pa
 4. Vérifiez le résultat. Corrigez ce qui ne va pas, puis relancez Learn et Apply : le résultat se rapproche.
 5. Pas convaincu ? **Undo on selected photos** rétablit vos valeurs précédentes. Chaque photo reçoit aussi un instantané avant la première modification.
 
+## Sans le plug-in : ligne de commande et XMP
+
+Le ZIP contient aussi `wae.exe`. Il lit vos retouches dans les fichiers `.xmp` placés à côté des RAW et y écrit les nouvelles valeurs. Les RAW ne sont jamais modifiés.
+
+1. Dans Lightroom, donnez un libellé de couleur aux photos retouchées, par exemple Red. Sélectionnez tout le mariage et appuyez sur **Ctrl+S** pour enregistrer les fichiers XMP.
+2. Ouvrez PowerShell dans le dossier `WeddingAutoExposure.lrplugin\engine` et lancez :
+
+   ```powershell
+   .\wae.exe learn "D:\Weddings\June 14" --label Red
+   .\wae.exe apply "D:\Weddings\June 14" --dry-run
+   .\wae.exe apply "D:\Weddings\June 14"
+   .\wae.exe undo  "D:\Weddings\June 14"
+   ```
+
+3. Dans Lightroom, sélectionnez les photos, puis **Metadata → Read Metadata from Files**.
+
+- `--label` doit correspondre au texte du libellé dans votre Lightroom. Sans lui, toutes les photos dont l’exposition ou la balance des blancs a changé servent à l’apprentissage.
+- Les DNG sont ignorés, car leurs réglages sont dans le fichier. Utilisez le plug-in pour eux.
+- Enregistrez les XMP avant Apply. Une photo sans XMP reçoit un nouveau fichier avec ces seules valeurs, et sa lecture peut remplacer d’autres réglages du catalogue.
+
 ## Résultats
 
 ![0.65 → 0.42 → 0.33 → 0.32 → 0.29 → 0.27 EV](images/results.svg)
@@ -45,6 +65,34 @@ Avec 50 photos apprises, l’erreur moyenne d’exposition est passée de **0,65
 
 La balance des blancs s’apprend uniquement sur le même mariage, car une règle générale n’apportait rien. Avec 50 photos, l’erreur moyenne a baissé de 28 % par rapport à As Shot. Les photos prises sous une lumière jamais corrigée restent en As Shot.
 
+## Conçu pour les mariages et les baptêmes
+
+Cérémonies orthodoxes et catholiques, églises sombres, lumière de fenêtre, extérieur, dîner et piste de danse, sans flash, avec un ou plusieurs. Montrez-lui quelques photos de chaque lumière et il les suit.
+
+| Lumière | Photos | Non retouchées | Après 50 photos |
+|---|--:|--:|--:|
+| Avec flash | 960 | 0,77 | **0,27** |
+| Sans flash | 699 | 0,50 | **0,30** |
+| Baptême × 2 | 340 | 0,95 | **0,29** |
+
+Erreur moyenne d’exposition, en EV. L’appareil indique seulement qu’un flash s’est déclenché, pas combien.
+
+## Comparaison avec Aftershoot
+
+J’ai testé les deux sur plusieurs mariages. Pour l’exposition et la balance des blancs, **j’ai trouvé le mien plus fiable**, car il apprend la lumière du mariage en cours. C’est mon expérience de photographe, pas un test indépendant.
+
+|  | Ce plug-in | Aftershoot Edit |
+|---|---|---|
+| **Prix** | Gratuit, open source | À partir de 30 $ par mois |
+| **Photos pour apprendre votre style** | 10, idéalement 50, du mariage en cours | Au moins 2 500, idéalement 5 000 |
+| **Ce qui est réglé** | Exposition, température, teinte | Retouche complète, plus recadrage, redressement et masques |
+| **Tri et retouche beauté** | Non | Oui, dans d’autres formules |
+| **Compatible avec** | Lightroom Classic ou fichiers XMP | Lightroom, Capture One et autres |
+| **Système** | Windows ; Mac non testé | Windows et Mac |
+| **Les photos restent sur votre ordinateur** | Oui | Oui |
+
+Choisissez Aftershoot si vous voulez le tri, la retouche beauté ou une retouche complète dans une seule application. Les informations sur Aftershoot viennent de ses pages de [tarifs](https://aftershoot.com/pricing/) et d’[aide](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile), consultées le 27 décembre 2026.
+
 ## Ce qui a été testé
 
 | | |
@@ -52,6 +100,7 @@ La balance des blancs s’apprend uniquement sur le même mariage, car une règl
 | Prédiction | 1 659 photos retouchées de 8 mariages, un seul photographe, boîtiers Nikon. Le résultat peut varier avec votre style et votre boîtier. |
 | Moteur Windows | Learn et Apply sur de vrais fichiers DNG, environ 0,3 seconde par photo la première fois |
 | Menus, fenêtres, Undo | Tests automatiques avec un Lightroom simulé. **Pas encore exécuté dans le vrai Lightroom Classic.** |
+| Ligne de commande | Learn, Apply et Undo sur 62 vrais fichiers NEF avec XMP. **La relecture du résultat dans Lightroom n’est pas encore testée.** |
 | Mac | Non testé. Nécessite Python et une installation depuis les sources. |
 
 ## Bon à savoir

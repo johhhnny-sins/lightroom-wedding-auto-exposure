@@ -66,7 +66,7 @@ def exposure(photos, this_wedding, earlier, start):
 def white_balance(photos, this_wedding):
     """Per photo (kelvin, tint), or None = keep the camera's white balance."""
     out = [None] * len(photos)
-    known = [p for p in this_wedding if p.get('kelvin') and p.get('cast') and p.get('user_kelvin')]
+    known = [p for p in this_wedding if p.get('kelvin') and p.get('cast') and (p['as_shot'] or p.get('user_kelvin'))]
     idx = [i for i, p in enumerate(photos) if p.get('kelvin') and p.get('cast')]
     if len(known) < MIN_THIS_WEDDING or not idx or all(p['as_shot'] for p in known):
         return out

@@ -12,5 +12,5 @@ return {
   LrMetadataProvider = 'Metadata.lua',
   LrLibraryMenuItems = { learn, apply, undo },
   LrExportMenuItems = { learn, apply, undo },      -- File > Plug-in Extras: also reachable from the Develop module
-  VERSION = { major = 0, minor = 1, revision = 0 },
+  VERSION = { major = 0, minor = 1, revision = 1 },
 }

@@ -6,13 +6,17 @@ $py = '.venv\Scripts\python.exe'
 if (-not (Test-Path $py)) { py -3 -m venv .venv }
 & $py -m pip install -q --disable-pip-version-check -r requirements.txt pyinstaller==6.22.3 lupa==2.9
 if ($LASTEXITCODE) { throw 'pip failed' }
-foreach ($t in 'test_engine', 'test_plugin') { & $py -B "tests\$t.py"; if ($LASTEXITCODE) { throw "$t failed" } }
+foreach ($t in 'test_engine', 'test_cli', 'test_plugin') { & $py -B "tests\$t.py"; if ($LASTEXITCODE) { throw "$t failed" } }
 
 $src = 'WeddingAutoExposure.lrplugin'
 $e = "$PSScriptRoot\$src\engine"
-& $py -m PyInstaller --noconfirm --clean --log-level WARN --onedir --noconsole --name engine `
-  --paths $e --add-data "$e\start.json;." --distpath build\dist --workpath build\work --specpath build "$e\main.py"
-if ($LASTEXITCODE) { throw 'PyInstaller failed' }
+# engine.exe has no window and serves the plug-in; wae.exe is the same engine for the command line. They share _internal.
+foreach ($x in @('engine', '--noconsole', 'main.py'), @('wae', '--console', 'cli.py')) {
+  & $py -m PyInstaller --noconfirm --clean --log-level WARN --onedir $x[1] --name $x[0] `
+    --paths $e --add-data "$e\start.json;." --distpath build\dist --workpath "build\work_$($x[0])" --specpath build "$e\$($x[2])"
+  if ($LASTEXITCODE) { throw 'PyInstaller failed' }
+}
+Copy-Item build\dist\wae\* build\dist\engine -Recurse -Force
 
 $out = "build\zip\$src"
 if (Test-Path build\zip) { Remove-Item build\zip -Recurse -Force }

@@ -37,6 +37,26 @@
 4. 检查结果，改正不满意的照片，然后再次 Learn 和 Apply，结果会更接近。
 5. 不满意？**Undo on selected photos** 会恢复之前的数值。首次更改前，每张照片还会保存一个快照。
 
+## 不装插件：命令行和 XMP
+
+ZIP 中还有 `wae.exe`。它从 RAW 旁边的 `.xmp` 文件读取你的修图数据，并把新数值写回那里。RAW 文件永远不会被修改。
+
+1. 在 Lightroom 中给修好的照片加上颜色标签，例如 Red。选中整场婚礼，按 **Ctrl+S** 保存 XMP 文件。
+2. 在 `WeddingAutoExposure.lrplugin\engine` 文件夹中打开 PowerShell，运行：
+
+   ```powershell
+   .\wae.exe learn "D:\Weddings\June 14" --label Red
+   .\wae.exe apply "D:\Weddings\June 14" --dry-run
+   .\wae.exe apply "D:\Weddings\June 14"
+   .\wae.exe undo  "D:\Weddings\June 14"
+   ```
+
+3. 在 Lightroom 中选中照片，点击 **Metadata → Read Metadata from Files**。
+
+- `--label` 必须与你的 Lightroom 中的标签文字一致。不加它时，会从所有改过曝光或白平衡的照片中学习。
+- DNG 会被跳过，因为它的设置保存在文件内部。请对它们使用插件。
+- 请在 Apply 之前保存 XMP。没有 XMP 的照片会得到一个只含这些数值的新文件，读取后可能替换目录中的其他设置。
+
 ## 测试结果
 
 ![0.65 → 0.42 → 0.33 → 0.32 → 0.29 → 0.27 EV](images/results.svg)
@@ -45,6 +65,34 @@
 
 白平衡只从同一场婚礼中学习，因为通用规则没有帮助。学习 50 张后，平均误差比 As Shot 降低 28%。如果某种光线你从未校正过，照片会保持 As Shot。
 
+## 为婚礼和洗礼而做
+
+东正教和天主教仪式、昏暗的教堂、窗光、户外、晚宴和舞池，不用闪光灯、用一支或多支都可以。每种光线给它看几张，它就会照着处理。
+
+| 光线 | 照片数 | 未调整 | 学习 50 张后 |
+|---|--:|--:|--:|
+| 使用闪光灯 | 960 | 0.77 | **0.27** |
+| 不用闪光灯 | 699 | 0.50 | **0.30** |
+| 洗礼 × 2 | 340 | 0.95 | **0.29** |
+
+平均曝光误差，单位 EV。相机只记录闪光灯是否触发，不记录数量。
+
+## 与 Aftershoot 比较
+
+我在多场婚礼上测试过两者。在曝光和白平衡方面，**我觉得自己的更可靠**，因为它学习的是你正在修的这场婚礼的光线。这是我作为摄影师的经验，并非独立评测。
+
+|  | 本插件 | Aftershoot Edit |
+|---|---|---|
+| **价格** | 免费、开源 | 每月 30 美元起 |
+| **学习你的风格所需照片** | 当前婚礼的 10 张，最好 50 张 | 至少 2,500 张，最好 5,000 张 |
+| **调整内容** | 曝光、色温、色调 | 完整修图，以及裁剪、拉直和蒙版 |
+| **选片和人像修饰** | 无 | 有，属于其他套餐 |
+| **适用于** | Lightroom Classic 或 XMP 文件 | Lightroom、Capture One 等 |
+| **系统** | Windows；Mac 未测试 | Windows 和 Mac |
+| **照片保留在你的电脑上** | 是 | 是 |
+
+如果你想在一个应用里完成选片、修饰或整套修图，请选择 Aftershoot。其信息来自官方[价格](https://aftershoot.com/pricing/)和[帮助](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile)页面，查阅于 2026 年 12 月 27 日。
+
 ## 已测试的内容
 
 | | |
@@ -52,6 +100,7 @@
 | 预测 | 8 场婚礼的 1,659 张成片，来自一位摄影师和尼康相机。你的风格和相机可能得到不同结果。 |
 | Windows 引擎 | 用真实 DNG 文件运行了 Learn 和 Apply，首次约每张 0.3 秒 |
 | 菜单、对话框、Undo | 使用模拟的 Lightroom 进行了自动测试。**尚未在真实的 Lightroom Classic 中运行。** |
+| 命令行 | 在 62 个带 XMP 的真实 NEF 文件上运行了 Learn、Apply 和 Undo。**尚未测试在 Lightroom 中读回结果。** |
 | Mac | 未测试。需要 Python，并从源代码安装。 |
 
 ## 注意事项

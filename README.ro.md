@@ -37,6 +37,26 @@ Un plugin gratuit care învață **expunerea și temperatura de culoare** din po
 4. Verifică rezultatul. Corectează ce nu-ți place, apoi din nou Learn și Apply: se apropie tot mai mult.
 5. Nu-ți place? **Undo on selected photos** readuce valorile dinainte. Fiecare poză primește și un snapshot înainte de prima schimbare.
 
+## Fără plugin: linie de comandă și XMP
+
+În ZIP găsești și `wae.exe`. Citește editările tale din fișierele `.xmp` de lângă RAW-uri și scrie acolo valorile noi. RAW-urile nu sunt modificate niciodată.
+
+1. În Lightroom, pune o etichetă de culoare pe pozele editate, de exemplu Red. Selectează toată nunta și apasă **Ctrl+S**, ca să salvezi fișierele XMP.
+2. Deschide PowerShell în folderul `WeddingAutoExposure.lrplugin\engine` și rulează:
+
+   ```powershell
+   .\wae.exe learn "D:\Weddings\June 14" --label Red
+   .\wae.exe apply "D:\Weddings\June 14" --dry-run
+   .\wae.exe apply "D:\Weddings\June 14"
+   .\wae.exe undo  "D:\Weddings\June 14"
+   ```
+
+3. În Lightroom, selectează pozele, apoi **Metadata → Read Metadata from Files**.
+
+- `--label` trebuie să fie exact textul etichetei din Lightroom-ul tău. Fără el, învață din toate pozele cu expunerea sau temperatura schimbată.
+- Fișierele DNG sunt sărite, pentru că își țin reglajele în interior. Pentru ele folosește pluginul.
+- Salvează fișierele XMP înainte de Apply. O poză fără XMP primește un fișier nou doar cu aceste valori, iar citirea lui poate înlocui alte reglaje din catalog.
+
 ## Rezultate
 
 ![0.65 → 0.42 → 0.33 → 0.32 → 0.29 → 0.27 EV](images/results.svg)
@@ -45,6 +65,34 @@ Cu 50 de poze învățate, eroarea medie de expunere a scăzut de la **0,65 EV l
 
 Temperatura se învață doar din aceeași nuntă, pentru că o regulă generală nu a ajutat. Cu 50 de poze, eroarea medie a scăzut cu 28% față de As Shot. Pozele dintr-o lumină pe care n-ai corectat-o rămân As Shot.
 
+## Făcut pentru nunți și botezuri
+
+Ceremonii ortodoxe și catolice, biserici întunecate, lumină de la geam, exterior, masă și dans, fără blitz, cu unul sau cu mai multe. Îi arăți câteva poze din fiecare lumină și le urmează.
+
+| Lumină | Poze | Neatinse | După 50 de poze |
+|---|--:|--:|--:|
+| Cu blitz | 960 | 0,77 | **0,27** |
+| Fără blitz | 699 | 0,50 | **0,30** |
+| Botez × 2 | 340 | 0,95 | **0,29** |
+
+Eroarea medie de expunere, în EV. Aparatul notează doar că s-a declanșat un blitz, nu și câte.
+
+## Comparație cu Aftershoot
+
+Le-am testat pe amândouă la mai multe nunți. La expunere și temperatură, **al meu mi s-a părut mai fiabil**, pentru că învață lumina nunții pe care o editezi. E experiența mea de fotograf, nu un test independent.
+
+|  | Acest plugin | Aftershoot Edit |
+|---|---|---|
+| **Preț** | Gratuit, open source | De la 30 $ pe lună |
+| **Poze necesare ca să-ți învețe stilul** | 10, ideal 50, din nunta curentă | Minimum 2.500, ideal 5.000 |
+| **Ce reglează** | Expunere, temperatură, tentă | Editare completă, plus crop, îndreptare și măști |
+| **Selecție și retuș** | Nu | Da, în alte abonamente |
+| **Merge cu** | Lightroom Classic sau fișiere XMP | Lightroom, Capture One și altele |
+| **Sistem** | Windows; Mac netestat | Windows și Mac |
+| **Pozele rămân pe calculatorul tău** | Da | Da |
+
+Alege Aftershoot dacă vrei selecție, retuș sau editare completă într-o singură aplicație. Datele despre Aftershoot vin din paginile lor de [prețuri](https://aftershoot.com/pricing/) și [ajutor](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile), verificate pe 27 decembrie 2026.
+
 ## Ce s-a testat
 
 | | |
@@ -52,6 +100,7 @@ Temperatura se învață doar din aceeași nuntă, pentru că o regulă general�
 | Predicția | 1.659 de poze editate de la 8 nunți, un singur fotograf, aparate Nikon. Cu stilul și aparatul tău poate ieși altfel. |
 | Motorul pe Windows | Learn și Apply pe DNG-uri reale, cam 0,3 secunde pe poză prima dată |
 | Meniuri, ferestre, Undo | Teste automate cu un Lightroom simulat. **Încă nerulat în Lightroom Classic real.** |
+| Linia de comandă | Learn, Apply și Undo pe 62 de NEF-uri reale cu XMP. **Citirea rezultatului înapoi în Lightroom nu e testată încă.** |
 | Mac | Netestat. Are nevoie de Python și de instalare din surse. |
 
 ## Bine de știut

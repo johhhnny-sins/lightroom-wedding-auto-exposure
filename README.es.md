@@ -37,6 +37,26 @@ Un plug-in gratuito que aprende la **exposición y el balance de blancos** de la
 4. Revisa el resultado. Corrige lo que no te guste y repite Learn y Apply: se acercará más.
 5. ¿No te convence? **Undo on selected photos** recupera tus valores anteriores. Además, cada foto recibe un snapshot antes del primer cambio.
 
+## Sin el plug-in: línea de comandos y XMP
+
+El ZIP también incluye `wae.exe`. Lee tus ediciones de los archivos `.xmp` que están junto a los RAW y escribe allí los valores nuevos. Los RAW nunca se modifican.
+
+1. En Lightroom, pon una etiqueta de color a las fotos editadas, por ejemplo Red. Selecciona toda la boda y pulsa **Ctrl+S** para guardar los archivos XMP.
+2. Abre PowerShell en la carpeta `WeddingAutoExposure.lrplugin\engine` y ejecuta:
+
+   ```powershell
+   .\wae.exe learn "D:\Weddings\June 14" --label Red
+   .\wae.exe apply "D:\Weddings\June 14" --dry-run
+   .\wae.exe apply "D:\Weddings\June 14"
+   .\wae.exe undo  "D:\Weddings\June 14"
+   ```
+
+3. En Lightroom, selecciona las fotos y elige **Metadata → Read Metadata from Files**.
+
+- `--label` debe coincidir con el texto de la etiqueta en tu Lightroom. Sin él, aprende de todas las fotos con exposición o balance de blancos modificados.
+- Los DNG se omiten porque guardan los ajustes dentro del archivo. Para ellos usa el plug-in.
+- Guarda los XMP antes de Apply. Una foto sin XMP recibe un archivo nuevo solo con estos valores, y al leerlo se pueden reemplazar otros ajustes del catálogo.
+
 ## Resultados
 
 ![0.65 → 0.42 → 0.33 → 0.32 → 0.29 → 0.27 EV](images/results.svg)
@@ -45,6 +65,34 @@ Con 50 fotos aprendidas, el error medio de exposición bajó de **0,65 EV a 0,29
 
 El balance de blancos se aprende solo de la misma boda, porque una regla general no ayudó. Con 50 fotos, el error medio bajó un 28 % respecto a As Shot. Las fotos con una luz que nunca corregiste se quedan en As Shot.
 
+## Hecho para bodas y bautizos
+
+Ceremonias ortodoxas y católicas, iglesias oscuras, luz de ventana, exteriores, cena y baile, sin flash, con uno o con varios. Le muestras algunas fotos de cada luz y las sigue.
+
+| Luz | Fotos | Sin editar | Después de 50 fotos |
+|---|--:|--:|--:|
+| Con flash | 960 | 0,77 | **0,27** |
+| Sin flash | 699 | 0,50 | **0,30** |
+| Bautizo × 2 | 340 | 0,95 | **0,29** |
+
+Error medio de exposición, en EV. La cámara solo registra que se disparó un flash, no cuántos.
+
+## Comparación con Aftershoot
+
+Probé ambos en varias bodas. En exposición y balance de blancos, **el mío me resultó más fiable**, porque aprende la luz de la boda que estás editando. Es mi experiencia como fotógrafo, no una prueba independiente.
+
+|  | Este plug-in | Aftershoot Edit |
+|---|---|---|
+| **Precio** | Gratis, código abierto | Desde 30 $ al mes |
+| **Fotos para aprender tu estilo** | 10, idealmente 50, de la boda actual | Mínimo 2500, idealmente 5000 |
+| **Qué ajusta** | Exposición, temperatura, matiz | Edición completa, además de recorte, enderezado y máscaras |
+| **Selección y retoque** | No | Sí, en otros planes |
+| **Funciona con** | Lightroom Classic o archivos XMP | Lightroom, Capture One y otros |
+| **Sistema** | Windows; Mac sin probar | Windows y Mac |
+| **Las fotos se quedan en tu equipo** | Sí | Sí |
+
+Elige Aftershoot si quieres selección, retoque o una edición completa en una sola aplicación. Los datos de Aftershoot provienen de sus páginas de [precios](https://aftershoot.com/pricing/) y [ayuda](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile), consultadas el 27 de diciembre de 2026.
+
 ## Qué se ha probado
 
 | | |
@@ -52,6 +100,7 @@ El balance de blancos se aprende solo de la misma boda, porque una regla general
 | Predicción | 1659 fotos editadas de 8 bodas, un solo fotógrafo, cámaras Nikon. Con tu estilo y tu cámara puede variar. |
 | Motor en Windows | Learn y Apply con archivos DNG reales, unos 0,3 segundos por foto la primera vez |
 | Menús, ventanas, Undo | Pruebas automáticas con un Lightroom simulado. **Aún no se ha ejecutado en Lightroom Classic real.** |
+| Línea de comandos | Learn, Apply y Undo con 62 archivos NEF reales con XMP. **Aún no se ha probado a leer el resultado en Lightroom.** |
 | Mac | Sin probar. Requiere Python e instalación desde el código. |
 
 ## Conviene saber

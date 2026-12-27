@@ -7,3 +7,5 @@ Wedding Auto Exposure for Lightroom Classic
 Undo on selected photos brings the earlier values back.
 
 Help, code and donations: https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure
+
+Without the plug-in: WeddingAutoExposure.lrplugin\engine\wae.exe works on RAW files with .xmp sidecars. Run it with --help.
