@@ -75,7 +75,10 @@ def same(a, b):
     def plain(v):
         n = main.number(v or '')
         return (v or '') if n is None else round(n, 2)
-    return all(plain(a[f]) == plain(b[f]) for f in FIELDS)
+    def state(v):
+        shot = v['WhiteBalance'] in (None, 'As Shot')              # Lightroom fills in the camera's kelvin and tint by itself
+        return plain(v['Exposure2012']), 'As Shot' if shot else tuple(plain(v[f]) for f in FIELDS[1:])
+    return state(a) == state(b)
 
 
 def edited(v):
@@ -143,7 +146,8 @@ def run(argv, data_dir):
             print('Average error on hidden photos: %s EV (general rule alone: %s EV).' % (info['error_after'], info['error_before']))
 
     elif a.command == 'apply':
-        result = main.apply([[r, 'skip'] for r in cars], data_dir, start, counter)
+        corrected = {r for r, s in cars.items() if main.photo_id(r) in done and not same(s.values(), done[main.photo_id(r)]['applied'])}
+        result = main.apply([[r, 'skip'] for r in cars if r not in corrected], data_dir, start, counter)
         info = {r[0]: r[1] for r in result if r[0].startswith('#')}
         todo = [r for r in result if not r[0].startswith('#')]
         plan = []
@@ -164,6 +168,8 @@ def run(argv, data_dir):
                 cars[path].save()
         print('%s %d photos, %d with a new white balance. %d could not be read.' % (
             'Would change' if a.dry_run else 'Changed', len(plan), sum(len(n) > 1 for _, n in plan), info['#failed']))
+        if corrected:
+            print('Left alone: %d photos you corrected after an earlier apply.' % len(corrected))
         if info.get('#this_wedding', 0) < 10:
             print('Nothing learned from this wedding yet, so only the general exposure rule was used.')
         if plan and not a.dry_run:

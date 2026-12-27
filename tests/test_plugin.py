@@ -113,6 +113,14 @@ def scenario(language):
             G.selected = lua.table_from([photos[31]] + photos[:10])
             run(lua, 'Learn')
             assert len(E.main.load_learned(tmp + '/WeddingAutoExposure/learned.json')) == 31
+            q = photos[45]
+            q.ds.Exposure2012 = 1.23                                  # corrected by hand after Apply
+            G.selected = lua.table_from([q])
+            run(lua, 'Apply')
+            assert q.ds.Exposure2012 == 1.23, 'a correction was overwritten'
+            G.choose.skipEdited = False
+            run(lua, 'Apply')
+            assert q.ds.Exposure2012 != 1.23, 'without the tick every selected photo is set'
             G.selected = lua.table_from(photos)
             run(lua, 'Undo')
             assert (p.ds.Exposure2012, p.ds.WhiteBalance, p.ds.Temperature, p.ds.Tint) == (0, 'As Shot', 5000, 3)

@@ -27,7 +27,7 @@ return {
   applyIntro = '%d poze RAW selectate.',
   exposure = 'Expunere',
   whiteBalance = 'Temperatură de culoare (doar unde ai corectat o lumină asemănătoare la nunta asta)',
-  skipEdited = 'Sari peste pozele din care a învățat',
+  skipEdited = 'Sari peste pozele din care a învățat și cele corectate de tine după Apply',
   snapshot = 'Salvează întâi un snapshot pentru fiecare poză',
   applyButton = 'Aplică',
   applyRunning = 'Reglez %d poze',

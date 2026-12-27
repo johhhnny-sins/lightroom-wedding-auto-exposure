@@ -27,7 +27,7 @@ return {
   applyIntro = '%d RAW photos selected.',
   exposure = 'Exposure',
   whiteBalance = 'White balance (only where you corrected similar light at this wedding)',
-  skipEdited = 'Skip the photos it learned from',
+  skipEdited = 'Skip the photos it learned from and those you corrected after Apply',
   snapshot = 'Save a snapshot of each photo first',
   applyButton = 'Apply',
   applyRunning = 'Setting %d photos',

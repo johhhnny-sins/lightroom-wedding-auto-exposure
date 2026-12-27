@@ -31,8 +31,11 @@ local function run(context)
   local lines, byPath = {}, {}
   for _, p in ipairs(photos) do
     local path = p:getRawMetadata('path')
-    lines[#lines + 1] = path .. '\t' .. (props.skipEdited and 'skip' or 'all')
-    byPath[path] = p
+    local applied = p:getPropertyForPlugin(_PLUGIN, 'applied')
+    if not (props.skipEdited and applied and applied ~= C.state(p:getDevelopSettings())) then    -- else: corrected since the last Apply
+      lines[#lines + 1] = path .. '\t' .. (props.skipEdited and 'skip' or 'all')
+      byPath[path] = p
+    end
   end
   local progress = LrProgressScope { title = string.format(T.applyRunning, #lines), functionContext = context }
   local rows, problem = C.engine('apply', lines, progress)

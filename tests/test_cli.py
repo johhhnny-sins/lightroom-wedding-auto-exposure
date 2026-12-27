@@ -40,6 +40,13 @@ def test_sidecar_formats():
                 assert '+9.00' in saved and 'crs:Contrast2012="+7"' in saved and 'xmp:Rating="3"' in saved
 
 
+def test_kelvin_filled_in_by_lightroom_is_not_a_correction():
+    applied = {'Exposure2012': '+0.50', 'WhiteBalance': None, 'Temperature': None, 'Tint': None}
+    saved = dict(applied, WhiteBalance='As Shot', Temperature='5000', Tint='3')
+    assert cli.same(saved, applied)
+    assert not cli.same(dict(saved, WhiteBalance='Custom'), applied) and not cli.same(dict(saved, Exposure2012='+0.60'), applied)
+
+
 def test_learn_apply_undo():
     r = random.Random(8)
     with tempfile.TemporaryDirectory() as tmp:
@@ -67,6 +74,12 @@ def test_learn_apply_undo():
             assert sum(a != b for a, b in zip(after[30:], before[30:])) >= 28       # one may land on the preset by chance
             cli.run(['learn', shoot], data)                # its own values are not learned
             assert len(main.load_learned(os.path.join(data, 'learned.json'))) == 30
+            fixed = cli.Sidecar(raws[40])                  # corrected by hand after Apply: the next Apply leaves it alone
+            fixed.put({'Exposure2012': '+1.23'})
+            fixed.save()
+            cli.run(['apply', shoot], data)
+            assert cli.Sidecar(raws[40]).values()['Exposure2012'] == '+1.23', 'a correction was overwritten'
+            assert cli.Sidecar(raws[41]).values() == after[41]
             cli.run(['undo', shoot], data)
             assert [cli.Sidecar(p).values() for p in raws] == before
         finally:
