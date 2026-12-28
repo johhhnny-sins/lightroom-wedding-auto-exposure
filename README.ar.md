@@ -15,7 +15,7 @@
 <p align="center">
 <a href="../../releases/latest/download/WeddingAutoExposure.zip"><img src="https://img.shields.io/badge/%D8%AA%D9%86%D8%B2%D9%8A%D9%84_%D9%84%D9%86%D8%B8%D8%A7%D9%85_Windows_%E2%80%8F%28ZIP%29-9A6420?style=for-the-badge&logo=windows&logoColor=white" alt="تنزيل لنظام Windows ‏(ZIP)" height="46"></a>
 &nbsp;
-<a href="https://ko-fi.com/johhhnnysins"><img src="https://img.shields.io/badge/%D8%A7%D8%AF%D8%B9%D9%85%D9%86%D9%8A_%D8%A8%D9%81%D9%86%D8%AC%D8%A7%D9%86_%D9%82%D9%87%D9%88%D8%A9-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="ادعمني بفنجان قهوة" height="46"></a>
+<a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/%D8%A7%D8%AA%D8%B1%D9%83_%D8%A5%D9%83%D8%B1%D8%A7%D9%85%D9%8A%D8%A9-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="اترك إكرامية" height="46"></a>
 </p>
 
 > **إصدار أولي (0.1).** جرّبها أولًا على بضع صور. يمكن التراجع عن كل تغيير.
