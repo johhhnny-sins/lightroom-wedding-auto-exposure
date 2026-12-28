@@ -1,8 +1,8 @@
 <div dir="rtl">
 
-<h1 align="center">Wedding Auto Exposure: ضبط التعريض وتوازن اللون الأبيض لصور الزفاف دفعة واحدة في Lightroom Classic</h1>
+<h1 align="center">ضبط التعريض وتوازن اللون الأبيض لصور الزفاف دفعة واحدة في Lightroom Classic: إضافة Wedding Auto Exposure</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure: ضبط التعريض وتوازن اللون الأبيض لصور الزفاف دفعة واحدة في Lightroom Classic" width="100%"></p>
+<p align="center"><img src="images/banner.svg" alt="ضبط التعريض وتوازن اللون الأبيض لصور الزفاف دفعة واحدة في Lightroom Classic: إضافة Wedding Auto Exposure" width="100%"></p>
 
 <div align="center">
 
