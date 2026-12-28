@@ -1,6 +1,6 @@
 <h1 align="center">Wedding Auto Exposure：在 Lightroom Classic 中批量调整婚礼照片的曝光和白平衡</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure：在 Lightroom Classic 中批量调整婚礼照片的曝光和白平衡" width="100%"></p>
+<p align="center"><img src="images/banner.png" alt="Wedding Auto Exposure：在 Lightroom Classic 中批量调整婚礼照片的曝光和白平衡" width="100%"></p>
 
 <div align="center">
 
@@ -21,7 +21,7 @@
 
 ## 工作原理
 
-![1. Edit 2. Learn 3. Apply](images/steps.svg)
+![1. Edit 2. Learn 3. Apply](images/steps.png)
 
 ## 环境要求与依赖
 
@@ -170,3 +170,5 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 ## 许可证
 
 [PolyForm Noncommercial 1.0.0](LICENSE)。免费使用，包括用于你自己的付费摄影和摄像工作。如需出售、作为服务提供或集成到商业产品中，请先通过 [issue](../../issues) 联系。部分思路来自 [Calotype](https://github.com/tobiashaas/Calotype)，详见 [NOTICE](NOTICE)。独立项目，与 Adobe 无关。
+
+横幅中的照片来自 [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/)，仍适用 [Pixabay 内容许可](https://pixabay.com/service/license-summary/)。

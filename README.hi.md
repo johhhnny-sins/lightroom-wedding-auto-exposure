@@ -1,6 +1,6 @@
 <h1 align="center">Wedding Auto Exposure: Lightroom Classic में शादी की फ़ोटो का एक्सपोज़र और व्हाइट बैलेंस एक साथ ठीक करें</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure: Lightroom Classic में शादी की फ़ोटो का एक्सपोज़र और व्हाइट बैलेंस एक साथ ठीक करें" width="100%"></p>
+<p align="center"><img src="images/banner.png" alt="Wedding Auto Exposure: Lightroom Classic में शादी की फ़ोटो का एक्सपोज़र और व्हाइट बैलेंस एक साथ ठीक करें" width="100%"></p>
 
 <div align="center">
 
@@ -21,7 +21,7 @@
 
 ## यह कैसे काम करता है
 
-![1. Edit 2. Learn 3. Apply](images/steps.svg)
+![1. Edit 2. Learn 3. Apply](images/steps.png)
 
 ## ज़रूरी चीज़ें और डिपेंडेंसी
 
@@ -170,3 +170,5 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 ## लाइसेंस
 
 [PolyForm Noncommercial 1.0.0](LICENSE)। मुफ़्त, आपके अपने सशुल्क फ़ोटो और वीडियो काम के लिए भी। इसे बेचने, सेवा के रूप में देने या किसी व्यावसायिक उत्पाद में शामिल करने से पहले [issue](../../issues) में पूछें।  कुछ विचार [Calotype](https://github.com/tobiashaas/Calotype) से लिए गए हैं; देखें [NOTICE](NOTICE)। स्वतंत्र प्रोजेक्ट, Adobe से कोई संबंध नहीं।
+
+बैनर की फ़ोटो [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/) से ली गई है और उस पर [Pixabay का कंटेंट लाइसेंस](https://pixabay.com/service/license-summary/) लागू रहता है।

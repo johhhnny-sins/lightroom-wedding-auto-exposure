@@ -1,6 +1,6 @@
 <h1 align="center">Wedding Auto Exposure: Batch Edit Exposure and White Balance in Lightroom Classic</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure: Batch Edit Exposure and White Balance in Lightroom Classic" width="100%"></p>
+<p align="center"><img src="images/banner.png" alt="Wedding Auto Exposure: Batch Edit Exposure and White Balance in Lightroom Classic" width="100%"></p>
 
 <div align="center">
 
@@ -21,7 +21,7 @@ A free plug-in that learns **exposure and white balance** from the photos you al
 
 ## How it works
 
-![1. Edit 2. Learn 3. Apply](images/steps.svg)
+![1. Edit 2. Learn 3. Apply](images/steps.png)
 
 ## Prerequisites and dependencies
 
@@ -170,3 +170,5 @@ Tell me in an [issue](../../issues) which camera and Lightroom version you use, 
 ## License
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Free, including for your own paid photo and video work. To sell it, offer it as a service or build it into a commercial product, ask first in an [issue](../../issues). Some ideas come from [Calotype](https://github.com/tobiashaas/Calotype); see [NOTICE](NOTICE). Independent project, not affiliated with Adobe.
+
+The banner uses a photo from [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/), which stays under the [Pixabay Content License](https://pixabay.com/service/license-summary/).

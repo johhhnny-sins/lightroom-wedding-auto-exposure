@@ -1,6 +1,6 @@
 <h1 align="center">Wedding Auto Exposure: Lightroom Classic에서 결혼식 사진의 노출과 화이트 밸런스 일괄 보정</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure: Lightroom Classic에서 결혼식 사진의 노출과 화이트 밸런스 일괄 보정" width="100%"></p>
+<p align="center"><img src="images/banner.png" alt="Wedding Auto Exposure: Lightroom Classic에서 결혼식 사진의 노출과 화이트 밸런스 일괄 보정" width="100%"></p>
 
 <div align="center">
 
@@ -21,7 +21,7 @@
 
 ## 작동 방식
 
-![1. Edit 2. Learn 3. Apply](images/steps.svg)
+![1. Edit 2. Learn 3. Apply](images/steps.png)
 
 ## 요구 사항 및 의존성
 
@@ -170,3 +170,5 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 ## 라이선스
 
 [PolyForm Noncommercial 1.0.0](LICENSE). 본인의 유료 사진·영상 작업을 포함해 무료로 사용할 수 있습니다. 판매, 서비스 제공 또는 상용 제품에 포함하려면 먼저 [issue](../../issues)로 문의해 주세요. 일부 아이디어는 [Calotype](https://github.com/tobiashaas/Calotype)에서 얻었습니다([NOTICE](NOTICE)). Adobe와 관련 없는 독립 프로젝트입니다.
+
+배너 사진은 [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/)에서 가져왔으며 [Pixabay 콘텐츠 라이선스](https://pixabay.com/service/license-summary/)가 적용됩니다.

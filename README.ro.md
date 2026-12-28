@@ -1,6 +1,6 @@
 <h1 align="center">Wedding Auto Exposure: expunere și balans de alb pentru toată nunta, în Lightroom Classic</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure: expunere și balans de alb pentru toată nunta, în Lightroom Classic" width="100%"></p>
+<p align="center"><img src="images/banner.png" alt="Wedding Auto Exposure: expunere și balans de alb pentru toată nunta, în Lightroom Classic" width="100%"></p>
 
 <div align="center">
 
@@ -21,7 +21,7 @@ Un plugin gratuit care învață **expunerea și temperatura de culoare** din po
 
 ## Cum funcționează
 
-![1. Edit 2. Learn 3. Apply](images/steps.svg)
+![1. Edit 2. Learn 3. Apply](images/steps.png)
 
 ## Cerințe și dependențe
 
@@ -170,3 +170,5 @@ Scrie într-un [issue](../../issues) ce aparat și ce versiune de Lightroom ai, 
 ## Licență
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, inclusiv pentru ședințele tale foto și video plătite. Dacă vrei să îl vinzi, să îl oferi ca serviciu sau să îl incluzi într-un produs comercial, anunță întâi printr-un [issue](../../issues). Câteva idei vin din [Calotype](https://github.com/tobiashaas/Calotype); vezi [NOTICE](NOTICE). Proiect independent, fără legătură cu Adobe.
+
+Bannerul folosește o poză de pe [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/), care rămâne sub [licența Pixabay](https://pixabay.com/service/license-summary/).

@@ -2,7 +2,7 @@
 
 <h1 align="center">ضبط التعريض وتوازن اللون الأبيض لصور الزفاف دفعة واحدة في Lightroom Classic: إضافة Wedding Auto Exposure</h1>
 
-<p align="center"><img src="images/banner.svg" alt="ضبط التعريض وتوازن اللون الأبيض لصور الزفاف دفعة واحدة في Lightroom Classic: إضافة Wedding Auto Exposure" width="100%"></p>
+<p align="center"><img src="images/banner.png" alt="ضبط التعريض وتوازن اللون الأبيض لصور الزفاف دفعة واحدة في Lightroom Classic: إضافة Wedding Auto Exposure" width="100%"></p>
 
 <div align="center">
 
@@ -22,7 +22,7 @@
 
 ## كيف تعمل
 
-![1. Edit 2. Learn 3. Apply](images/steps.svg)
+![1. Edit 2. Learn 3. Apply](images/steps.png)
 
 ## المتطلبات والاعتماديات
 
@@ -183,5 +183,7 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 ## الترخيص
 
 [PolyForm Noncommercial 1.0.0](LICENSE). مجاني، حتى لأعمالك المدفوعة في التصوير الفوتوغرافي والفيديو. لبيعه أو تقديمه كخدمة أو دمجه في منتج تجاري، اسأل أولًا عبر [issue](../../issues). بعض الأفكار مأخوذة من [Calotype](https://github.com/tobiashaas/Calotype)؛ راجع [NOTICE](NOTICE). مشروع مستقل لا علاقة له بشركة Adobe.
+
+صورة اللافتة من [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/)، وتبقى خاضعة لـ[رخصة محتوى Pixabay](https://pixabay.com/service/license-summary/).
 
 </div>

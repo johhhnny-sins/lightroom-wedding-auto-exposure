@@ -1,6 +1,6 @@
 <h1 align="center">Wedding Auto Exposure：Lightroom Classic で結婚式写真の露出とホワイトバランスを一括補正</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure：Lightroom Classic で結婚式写真の露出とホワイトバランスを一括補正" width="100%"></p>
+<p align="center"><img src="images/banner.png" alt="Wedding Auto Exposure：Lightroom Classic で結婚式写真の露出とホワイトバランスを一括補正" width="100%"></p>
 
 <div align="center">
 
@@ -21,7 +21,7 @@
 
 ## 仕組み
 
-![1. Edit 2. Learn 3. Apply](images/steps.svg)
+![1. Edit 2. Learn 3. Apply](images/steps.png)
 
 ## 動作環境と必要なもの
 
@@ -170,3 +170,5 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 ## ライセンス
 
 [PolyForm Noncommercial 1.0.0](LICENSE)。無料です。ご自身の有償の写真・動画撮影の仕事にも使えます。販売、サービスとしての提供、商用製品への組み込みは、事前に [issue](../../issues) でご連絡ください。一部のアイデアは [Calotype](https://github.com/tobiashaas/Calotype) を参考にしています（[NOTICE](NOTICE)）。Adobe とは無関係の独立したプロジェクトです。
+
+バナーの写真は [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/) のもので、[Pixabay コンテンツライセンス](https://pixabay.com/service/license-summary/)が適用されます。

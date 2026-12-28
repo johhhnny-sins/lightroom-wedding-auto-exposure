@@ -1,6 +1,6 @@
 <h1 align="center">Wedding Auto Exposure : exposition et balance des blancs par lot dans Lightroom Classic pour les photos de mariage</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure : exposition et balance des blancs par lot dans Lightroom Classic pour les photos de mariage" width="100%"></p>
+<p align="center"><img src="images/banner.png" alt="Wedding Auto Exposure : exposition et balance des blancs par lot dans Lightroom Classic pour les photos de mariage" width="100%"></p>
 
 <div align="center">
 
@@ -21,7 +21,7 @@ Un plug-in gratuit qui apprend **l’exposition et la balance des blancs** à pa
 
 ## Fonctionnement
 
-![1. Edit 2. Learn 3. Apply](images/steps.svg)
+![1. Edit 2. Learn 3. Apply](images/steps.png)
 
 ## Prérequis et dépendances
 
@@ -170,3 +170,5 @@ Indiquez dans une [issue](../../issues) votre boîtier, votre version de Lightro
 ## Licence
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, y compris pour vos propres prestations photo et vidéo payantes. Pour le vendre, le proposer comme service ou l’intégrer à un produit commercial, demandez d’abord dans une [issue](../../issues). Certaines idées viennent de [Calotype](https://github.com/tobiashaas/Calotype) ; voir [NOTICE](NOTICE). Projet indépendant, sans lien avec Adobe.
+
+La bannière utilise une photo de [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/), qui reste soumise à la [licence de contenu Pixabay](https://pixabay.com/service/license-summary/).
