@@ -184,6 +184,6 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 [PolyForm Noncommercial 1.0.0](LICENSE). مجاني، حتى لأعمالك المدفوعة في التصوير الفوتوغرافي والفيديو. لبيعه أو تقديمه كخدمة أو دمجه في منتج تجاري، اسأل أولًا عبر [issue](../../issues). بعض الأفكار مأخوذة من [Calotype](https://github.com/tobiashaas/Calotype)؛ راجع [NOTICE](NOTICE). مشروع مستقل لا علاقة له بشركة Adobe.
 
-صورة اللافتة من [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/)، وتبقى خاضعة لـ[رخصة محتوى Pixabay](https://pixabay.com/service/license-summary/).
+صورتا اللافتة ([الصورة الرئيسية](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/) و[يد بإبهام مرفوع](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)) من Pixabay، وتبقيان خاضعتين لـ[رخصة محتوى Pixabay](https://pixabay.com/service/license-summary/).
 
 </div>

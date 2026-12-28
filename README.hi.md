@@ -171,4 +171,4 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 [PolyForm Noncommercial 1.0.0](LICENSE)। मुफ़्त, आपके अपने सशुल्क फ़ोटो और वीडियो काम के लिए भी। इसे बेचने, सेवा के रूप में देने या किसी व्यावसायिक उत्पाद में शामिल करने से पहले [issue](../../issues) में पूछें।  कुछ विचार [Calotype](https://github.com/tobiashaas/Calotype) से लिए गए हैं; देखें [NOTICE](NOTICE)। स्वतंत्र प्रोजेक्ट, Adobe से कोई संबंध नहीं।
 
-बैनर की फ़ोटो [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/) से ली गई है और उस पर [Pixabay का कंटेंट लाइसेंस](https://pixabay.com/service/license-summary/) लागू रहता है।
+बैनर की दोनों फ़ोटो ([मुख्य फ़ोटो](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/), [अंगूठा दिखाता हाथ](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)) Pixabay से ली गई हैं और उन पर [Pixabay का कंटेंट लाइसेंस](https://pixabay.com/service/license-summary/) लागू रहता है।

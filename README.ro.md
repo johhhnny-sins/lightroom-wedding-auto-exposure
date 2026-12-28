@@ -171,4 +171,4 @@ Scrie într-un [issue](../../issues) ce aparat și ce versiune de Lightroom ai, 
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, inclusiv pentru ședințele tale foto și video plătite. Dacă vrei să îl vinzi, să îl oferi ca serviciu sau să îl incluzi într-un produs comercial, anunță întâi printr-un [issue](../../issues). Câteva idei vin din [Calotype](https://github.com/tobiashaas/Calotype); vezi [NOTICE](NOTICE). Proiect independent, fără legătură cu Adobe.
 
-Bannerul folosește o poză de pe [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/), care rămâne sub [licența Pixabay](https://pixabay.com/service/license-summary/).
+Bannerul folosește două poze de pe Pixabay ([poza principală](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/), [mâna cu degetul mare ridicat](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)), care rămân sub [licența Pixabay](https://pixabay.com/service/license-summary/).

@@ -171,4 +171,4 @@ Indiquez dans une [issue](../../issues) votre boîtier, votre version de Lightro
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, y compris pour vos propres prestations photo et vidéo payantes. Pour le vendre, le proposer comme service ou l’intégrer à un produit commercial, demandez d’abord dans une [issue](../../issues). Certaines idées viennent de [Calotype](https://github.com/tobiashaas/Calotype) ; voir [NOTICE](NOTICE). Projet indépendant, sans lien avec Adobe.
 
-La bannière utilise une photo de [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/), qui reste soumise à la [licence de contenu Pixabay](https://pixabay.com/service/license-summary/).
+La bannière utilise deux photos de Pixabay ([photo principale](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/), [pouce levé](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)), qui restent soumises à la [licence de contenu Pixabay](https://pixabay.com/service/license-summary/).

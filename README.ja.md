@@ -171,4 +171,4 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 [PolyForm Noncommercial 1.0.0](LICENSE)。無料です。ご自身の有償の写真・動画撮影の仕事にも使えます。販売、サービスとしての提供、商用製品への組み込みは、事前に [issue](../../issues) でご連絡ください。一部のアイデアは [Calotype](https://github.com/tobiashaas/Calotype) を参考にしています（[NOTICE](NOTICE)）。Adobe とは無関係の独立したプロジェクトです。
 
-バナーの写真は [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/) のもので、[Pixabay コンテンツライセンス](https://pixabay.com/service/license-summary/)が適用されます。
+バナーの写真 2 点（[メイン写真](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/)、[親指を立てた手](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)）は Pixabay のもので、[Pixabay コンテンツライセンス](https://pixabay.com/service/license-summary/)が適用されます。

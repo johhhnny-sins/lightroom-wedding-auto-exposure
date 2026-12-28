@@ -171,4 +171,4 @@ Tell me in an [issue](../../issues) which camera and Lightroom version you use, 
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Free, including for your own paid photo and video work. To sell it, offer it as a service or build it into a commercial product, ask first in an [issue](../../issues). Some ideas come from [Calotype](https://github.com/tobiashaas/Calotype); see [NOTICE](NOTICE). Independent project, not affiliated with Adobe.
 
-The banner uses a photo from [Pixabay](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/), which stays under the [Pixabay Content License](https://pixabay.com/service/license-summary/).
+The banner uses two photos from Pixabay ([main photo](https://pixabay.com/photos/marriage-bride-romance-bridal-gown-4507708/), [thumbs-up](https://pixabay.com/photos/hand-finger-like-arm-thumbs-up-5983039/)), which stay under the [Pixabay Content License](https://pixabay.com/service/license-summary/).
