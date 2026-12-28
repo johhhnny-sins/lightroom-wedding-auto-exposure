@@ -99,7 +99,7 @@ ZIP 中还有 `wae.exe`。它从 RAW 旁边的 `.xmp` 文件读取你的修图�
 |---|---|
 | 预测 | 8 场婚礼的 1,659 张成片，来自一位摄影师和尼康相机。你的风格和相机可能得到不同结果。 |
 | Windows 引擎 | 用真实 DNG 文件运行了 Learn 和 Apply，首次约每张 0.3 秒 |
-| 菜单、对话框、Undo | 使用模拟的 Lightroom 进行了自动测试。**尚未在真实的 Lightroom Classic 中运行。** |
+| 菜单、对话框、Undo | 使用模拟的 Lightroom 进行了自动测试。作者也已在真实的 Lightroom Classic 中测试了 Learn、Apply 和 Undo。 |
 | 命令行 | 在 62 个带 XMP 的真实 NEF 文件上运行了 Learn、Apply 和 Undo。**尚未测试在 Lightroom 中读回结果。** |
 | Mac | 未测试。需要 Python，并从源代码安装。 |
 

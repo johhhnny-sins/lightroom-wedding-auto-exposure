@@ -99,7 +99,7 @@ Choisissez Aftershoot si vous voulez le tri, la retouche beauté ou une retouche
 |---|---|
 | Prédiction | 1 659 photos retouchées de 8 mariages, un seul photographe, boîtiers Nikon. Le résultat peut varier avec votre style et votre boîtier. |
 | Moteur Windows | Learn et Apply sur de vrais fichiers DNG, environ 0,3 seconde par photo la première fois |
-| Menus, fenêtres, Undo | Tests automatiques avec un Lightroom simulé. **Pas encore exécuté dans le vrai Lightroom Classic.** |
+| Menus, fenêtres, Undo | Tests automatiques avec un Lightroom simulé. Learn, Apply et Undo ont aussi été testés par l’auteur dans le vrai Lightroom Classic. |
 | Ligne de commande | Learn, Apply et Undo sur 62 vrais fichiers NEF avec XMP. **La relecture du résultat dans Lightroom n’est pas encore testée.** |
 | Mac | Non testé. Nécessite Python et une installation depuis les sources. |
 

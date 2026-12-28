@@ -99,7 +99,7 @@ Choose Aftershoot if you want culling, retouching or a complete edit in one app.
 |---|---|
 | Prediction | 1,659 edited photos from 8 weddings, one photographer, Nikon cameras. Your style and camera may give other results. |
 | Windows engine | Learn and Apply on real DNG files, about 0.3 seconds per photo the first time |
-| Menus, dialogs, Undo | Automatic tests with a simulated Lightroom. **Not yet run in the real Lightroom Classic.** |
+| Menus, dialogs, Undo | Automatic tests with a simulated Lightroom. Learn, Apply and Undo also tested by the author in the real Lightroom Classic. |
 | Command line | Learn, Apply and Undo on 62 real NEF files with XMP. **Reading the result back in Lightroom is not tested yet.** |
 | Mac | Not tested. It needs Python and an install from source. |
 

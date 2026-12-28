@@ -99,7 +99,7 @@ ZIP에는 `wae.exe`도 들어 있습니다. RAW 옆의 `.xmp` 파일에서 보�
 |---|---|
 | 예측 | 결혼식 8건의 보정 사진 1,659장, 사진가 1명, 니콘 카메라. 스타일과 카메라에 따라 결과가 다를 수 있습니다. |
 | Windows 엔진 | 실제 DNG 파일로 Learn과 Apply 실행, 처음에는 장당 약 0.3초 |
-| 메뉴, 대화 상자, Undo | 모의 Lightroom으로 자동 테스트. **실제 Lightroom Classic에서는 아직 실행하지 않았습니다.** |
+| 메뉴, 대화 상자, Undo | 모의 Lightroom으로 자동 테스트. Learn, Apply, Undo는 제작자가 실제 Lightroom Classic에서도 테스트했습니다. |
 | 명령줄 | XMP가 있는 실제 NEF 62장으로 Learn, Apply, Undo 실행. **결과를 Lightroom에서 다시 읽는 것은 아직 테스트하지 않았습니다.** |
 | Mac | 테스트하지 않음. Python과 소스 설치가 필요합니다. |
 

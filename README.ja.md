@@ -99,7 +99,7 @@ ZIP には `wae.exe` も入っています。RAW の横にある `.xmp` ファ�
 |---|---|
 | 予測 | 結婚式 8 件、編集済み 1,659 枚、フォトグラファー 1 名、ニコン機。スタイルやカメラによって結果は変わります。 |
 | Windows エンジン | 実際の DNG で Learn と Apply を実行。初回は 1 枚あたり約 0.3 秒 |
-| メニュー、ダイアログ、Undo | 模擬 Lightroom での自動テスト。**実際の Lightroom Classic ではまだ実行していません。** |
+| メニュー、ダイアログ、Undo | 模擬 Lightroom での自動テスト。Learn、Apply、Undo は作者が実際の Lightroom Classic でもテスト済みです。 |
 | コマンドライン | XMP 付きの実際の NEF 62 枚で Learn、Apply、Undo を実行。**結果を Lightroom で読み込むテストはまだです。** |
 | Mac | 未テスト。Python とソースからのインストールが必要です。 |
 

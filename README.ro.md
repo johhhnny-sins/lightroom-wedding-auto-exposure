@@ -99,7 +99,7 @@ Alege Aftershoot dacă vrei selecție, retuș sau editare completă într-o sing
 |---|---|
 | Predicția | 1.659 de poze editate de la 8 nunți, un singur fotograf, aparate Nikon. Cu stilul și aparatul tău poate ieși altfel. |
 | Motorul pe Windows | Learn și Apply pe DNG-uri reale, cam 0,3 secunde pe poză prima dată |
-| Meniuri, ferestre, Undo | Teste automate cu un Lightroom simulat. **Încă nerulat în Lightroom Classic real.** |
+| Meniuri, ferestre, Undo | Teste automate cu un Lightroom simulat. Learn, Apply și Undo, testate de autor și în Lightroom Classic real. |
 | Linia de comandă | Learn, Apply și Undo pe 62 de NEF-uri reale cu XMP. **Citirea rezultatului înapoi în Lightroom nu e testată încă.** |
 | Mac | Netestat. Are nevoie de Python și de instalare din surse. |
 

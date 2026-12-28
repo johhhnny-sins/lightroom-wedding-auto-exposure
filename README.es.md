@@ -99,7 +99,7 @@ Elige Aftershoot si quieres selección, retoque o una edición completa en una s
 |---|---|
 | Predicción | 1659 fotos editadas de 8 bodas, un solo fotógrafo, cámaras Nikon. Con tu estilo y tu cámara puede variar. |
 | Motor en Windows | Learn y Apply con archivos DNG reales, unos 0,3 segundos por foto la primera vez |
-| Menús, ventanas, Undo | Pruebas automáticas con un Lightroom simulado. **Aún no se ha ejecutado en Lightroom Classic real.** |
+| Menús, ventanas, Undo | Pruebas automáticas con un Lightroom simulado. El autor también probó Learn, Apply y Undo en Lightroom Classic real. |
 | Línea de comandos | Learn, Apply y Undo con 62 archivos NEF reales con XMP. **Aún no se ha probado a leer el resultado en Lightroom.** |
 | Mac | Sin probar. Requiere Python e instalación desde el código. |
 
