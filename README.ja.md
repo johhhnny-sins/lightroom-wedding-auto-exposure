@@ -1,6 +1,6 @@
-<h1 align="center">Wedding Auto Exposure（Lightroom Classic 用）</h1>
+<h1 align="center">Wedding Auto Exposure：Lightroom Classic で結婚式写真の露出とホワイトバランスを一括補正</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure（Lightroom Classic 用）" width="100%"></p>
+<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure：Lightroom Classic で結婚式写真の露出とホワイトバランスを一括補正" width="100%"></p>
 
 <div align="center">
 
@@ -22,6 +22,19 @@
 ## 仕組み
 
 ![1. Edit 2. Learn 3. Apply](images/steps.svg)
+
+## 動作環境と必要なもの
+
+| 項目 | 必須 | 説明 |
+|---|---|---|
+| Windows 10 または 11（64 ビット） | 必須 | Windows 11 で動作確認済み |
+| Lightroom Classic | プラグインを使う場合 | 作者はバージョン 12.3 で使用。クラウド版の Lightroom では動きません。 |
+| RAW（ベイヤーセンサー）または DNG の写真 | 必須 | 編集済みの写真が最低 10 枚、できれば 50 枚 |
+| RAW と同じ場所にある XMP ファイル | `wae.exe` を使う場合のみ | Lightroom で **Ctrl+S** を押して保存します |
+| インターネット接続 | ダウンロード時のみ | 写真などのアップロードは一切ありません |
+| Python 3.12 以降、`rawpy`、`numpy`、`ExifRead` | ソースから使う場合のみ | `build.ps1` が `requirements.txt` のライブラリと、ビルドとテスト用の PyInstaller、`lupa` をインストールします |
+
+ZIP には必要なものがすべて入っているので、Python のインストールは不要です。
 
 ## インストール
 
@@ -56,6 +69,19 @@ ZIP には `wae.exe` も入っています。RAW の横にある `.xmp` ファ�
 - `--label` はお使いの Lightroom のラベル名と一致させてください。省略すると、露出かホワイトバランスを変更したすべての写真から学習します。
 - DNG は設定がファイル内に保存されるため、スキップされます。プラグインをお使いください。
 - Apply の前に XMP を保存してください。XMP のない写真にはこれらの値だけの新しいファイルが作られ、読み込むとカタログのほかの設定が置き換わることがあります。
+
+## Claude Code、Codex などの AI CLI で使う
+
+[`AGENTS.md`](AGENTS.md)（英語）に、AI エージェントが `wae` を安全に使うための手順をまとめています。Codex は自動で読み込み、Claude Code は `CLAUDE.md` 経由で読み込みます。ほかのツールでは、最初に `AGENTS.md` を読むよう指示してください。
+
+```powershell
+git clone https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure
+cd lightroom-wedding-auto-exposure
+```
+
+このフォルダーでツールを起動し、次の文を貼り付けます。
+
+> AGENTS.md を読んでください。結婚式の写真は D:\Weddings\June 14 にあり、編集済みの写真には Red ラベルを付けています。その写真から学習し、まずドライランの結果を見せてください。書き込む前に必ず確認してください。
 
 ## 結果
 
@@ -110,6 +136,20 @@ ZIP には `wae.exe` も入っています。RAW の横にある `.xmp` ファ�
 - JPEG と、富士フイルム X-Trans などベイヤー配列以外の RAW はスキップされます。
 - 学習内容は `%APPDATA%\WeddingAutoExposure` に保存され、プラグインを更新しても消えません。
 - `engine.exe` は署名されていないため、Windows の警告が出ることがあります。コードはここで確認でき、自分でビルドすることもできます。
+
+## よくある質問
+
+**写真はアップロードされますか？** いいえ。すべてお使いの PC 上で処理されます。
+
+**RAW ファイルは変更されますか？** いいえ。プラグインが変えるのは Lightroom カタログ内の設定だけで、`wae.exe` が書き込むのも `.xmp` ファイルだけです。
+
+**Lightroom の「自動」ボタンとの違いは？** 「自動」は、この結婚式をあなたがどう編集したかを知りません。このプラグインは、補正済みの写真から学習します。
+
+**クラウド版の Lightroom やスマートフォンでも使えますか？** いいえ。Lightroom Classic 専用です。
+
+**「Only 4 edited photos found, at least 10 are needed」と表示されます。** Lightroom で編集済みの写真を選び、**Ctrl+S** を押してから、もう一度 `learn` を実行してください。`--label` を付けた場合は、ラベル名と一致しているか確認してください。
+
+**元に戻せますか？** はい。**Undo on selected photos** または `wae.exe undo` で戻せます。
 
 ## ソースからインストール
 

@@ -1,6 +1,6 @@
-<h1 align="center">Wedding Auto Exposure (Lightroom Classic용)</h1>
+<h1 align="center">Wedding Auto Exposure: Lightroom Classic에서 결혼식 사진의 노출과 화이트 밸런스 일괄 보정</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure (Lightroom Classic용)" width="100%"></p>
+<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure: Lightroom Classic에서 결혼식 사진의 노출과 화이트 밸런스 일괄 보정" width="100%"></p>
 
 <div align="center">
 
@@ -22,6 +22,19 @@
 ## 작동 방식
 
 ![1. Edit 2. Learn 3. Apply](images/steps.svg)
+
+## 요구 사항 및 의존성
+
+| 항목 | 필수 여부 | 설명 |
+|---|---|---|
+| Windows 10 또는 11(64비트) | 필수 | Windows 11에서 테스트 |
+| Lightroom Classic | 플러그인을 쓸 때 | 제작자는 12.3 버전에서 사용합니다. 클라우드 버전 Lightroom에서는 작동하지 않습니다. |
+| RAW(베이어 센서) 또는 DNG 사진 | 필수 | 직접 보정한 사진이 최소 10장, 가능하면 50장 |
+| RAW 옆의 XMP 파일 | `wae.exe`를 쓸 때만 | Lightroom에서 **Ctrl+S**로 저장 |
+| 인터넷 연결 | 내려받을 때만 | 아무것도 업로드하지 않습니다 |
+| Python 3.12 이상, `rawpy`, `numpy`, `ExifRead` | 소스에서 설치할 때만 | `build.ps1`이 `requirements.txt`의 라이브러리와 빌드 및 테스트용 PyInstaller, `lupa`를 설치합니다 |
+
+ZIP에 필요한 것이 모두 들어 있어 Python을 설치하지 않아도 됩니다.
 
 ## 설치
 
@@ -56,6 +69,19 @@ ZIP에는 `wae.exe`도 들어 있습니다. RAW 옆의 `.xmp` 파일에서 보�
 - `--label`은 사용 중인 Lightroom의 레이블 글자와 같아야 합니다. 생략하면 노출이나 화이트 밸런스를 바꾼 모든 사진에서 배웁니다.
 - DNG는 설정이 파일 안에 저장되므로 건너뜁니다. 플러그인을 사용하세요.
 - Apply 전에 XMP를 저장하세요. XMP가 없는 사진에는 이 값만 담긴 새 파일이 생기며, 이를 읽으면 카탈로그의 다른 설정이 바뀔 수 있습니다.
+
+## Claude Code, Codex 등 AI CLI와 함께 사용하기
+
+[`AGENTS.md`](AGENTS.md)(영문)에는 AI 에이전트가 `wae`를 안전하게 사용하는 방법이 적혀 있습니다. Codex는 이 파일을 자동으로 읽고, Claude Code는 `CLAUDE.md`를 통해 읽습니다. 다른 도구에서는 먼저 `AGENTS.md`를 읽으라고 요청하세요.
+
+```powershell
+git clone https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure
+cd lightroom-wedding-auto-exposure
+```
+
+해당 폴더에서 도구를 실행한 뒤 다음을 붙여 넣으세요.
+
+> AGENTS.md를 읽어 줘. 결혼식 사진은 D:\Weddings\June 14에 있고, 내가 보정한 사진에는 Red 레이블이 붙어 있어. 그 사진들로 학습한 다음 먼저 모의 실행 결과를 보여 주고, 무엇이든 쓰기 전에 나에게 물어봐.
 
 ## 결과
 
@@ -110,6 +136,20 @@ ZIP에는 `wae.exe`도 들어 있습니다. RAW 옆의 `.xmp` 파일에서 보�
 - JPEG와 후지필름 X-Trans처럼 베이어 방식이 아닌 센서의 RAW는 건너뜁니다.
 - 학습 내용은 `%APPDATA%\WeddingAutoExposure`에 저장되며 플러그인을 업데이트해도 지워지지 않습니다.
 - `engine.exe`는 서명되지 않아 Windows 경고가 나타날 수 있습니다. 여기서 코드를 읽거나 직접 빌드할 수 있습니다.
+
+## 자주 묻는 질문
+
+**사진이 업로드되나요?** 아니요. 모든 작업은 내 PC에서 이루어집니다.
+
+**RAW 파일이 바뀌나요?** 아니요. 플러그인은 Lightroom 카탈로그의 설정만 바꾸고, `wae.exe`는 `.xmp` 파일만 씁니다.
+
+**Lightroom의 자동 버튼과 무엇이 다른가요?** 자동 버튼은 이 결혼식을 어떻게 보정했는지 알지 못합니다. 이 플러그인은 이미 보정한 사진에서 배웁니다.
+
+**클라우드 버전 Lightroom이나 휴대전화에서도 되나요?** 아니요. Lightroom Classic에서만 됩니다.
+
+**“Only 4 edited photos found, at least 10 are needed”라고 나옵니다.** Lightroom에서 보정한 사진을 선택하고 **Ctrl+S**를 누른 뒤 `learn`을 다시 실행하세요. `--label`을 썼다면 레이블 글자와 같은지 확인하세요.
+
+**되돌릴 수 있나요?** 네. **Undo on selected photos**나 `wae.exe undo`로 되돌릴 수 있습니다.
 
 ## 소스에서 설치
 

@@ -1,6 +1,6 @@
-<h1 align="center">Wedding Auto Exposure for Lightroom Classic</h1>
+<h1 align="center">Wedding Auto Exposure: Batch Edit Exposure and White Balance in Lightroom Classic</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure for Lightroom Classic" width="100%"></p>
+<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure: Batch Edit Exposure and White Balance in Lightroom Classic" width="100%"></p>
 
 <div align="center">
 
@@ -22,6 +22,19 @@ A free plug-in that learns **exposure and white balance** from the photos you al
 ## How it works
 
 ![1. Edit 2. Learn 3. Apply](images/steps.svg)
+
+## Prerequisites and dependencies
+
+| What | Needed? | Details |
+|---|---|---|
+| Windows 10 or 11, 64-bit | Yes | Tested on Windows 11 |
+| Lightroom Classic | For the plug-in | Used by the author on version 12.3. The cloud version of Lightroom cannot run it. |
+| RAW (Bayer sensor) or DNG photos | Yes | At least 10 you already edited, ideally 50 |
+| XMP files next to the RAW files | Only for `wae.exe` | Save them from Lightroom with **Ctrl+S** |
+| Internet connection | Only to download | Nothing is uploaded |
+| Python 3.12 or newer, `rawpy`, `numpy`, `ExifRead` | Only from source | `build.ps1` installs the libraries from `requirements.txt`, plus PyInstaller and `lupa` for the build and the tests |
+
+The ZIP already contains everything it needs: you do not install Python.
 
 ## Install
 
@@ -56,6 +69,19 @@ The ZIP also contains `wae.exe`. It reads your edits from the `.xmp` files next 
 - `--label` must match the label text in your Lightroom. Without it, every photo with changed exposure or white balance is learned from.
 - DNG files are skipped, because they keep their settings inside the file. Use the plug-in for those.
 - Save the XMP files before Apply. A photo without one gets a new file with only these values, and reading it can replace other settings from your catalog.
+
+## Use it with Claude Code, Codex or another AI CLI
+
+[`AGENTS.md`](AGENTS.md) tells the agent how to use `wae` safely. Codex reads it automatically, and Claude Code loads it through `CLAUDE.md`. In any other tool, ask it to read `AGENTS.md` first.
+
+```powershell
+git clone https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure
+cd lightroom-wedding-auto-exposure
+```
+
+Start your tool in that folder, then paste:
+
+> Read AGENTS.md. My wedding photos are in D:\Weddings\June 14, and the ones I edited have the Red label. Learn from them, show me a dry run, and ask me before you write anything.
 
 ## Results
 
@@ -110,6 +136,20 @@ Choose Aftershoot if you want culling, retouching or a complete edit in one app.
 - JPEG files are skipped. So are RAW files from sensors that are not Bayer, such as Fujifilm X-Trans.
 - What it learned stays in `%APPDATA%\WeddingAutoExposure`. Updating the plug-in does not erase it.
 - `engine.exe` is not signed, so Windows may show a warning. You can read the code here or build it yourself.
+
+## FAQ
+
+**Does it upload my photos?** No. Everything runs on your PC.
+
+**Does it change my RAW files?** No. The plug-in changes the settings in your Lightroom catalog, and `wae.exe` writes only `.xmp` files.
+
+**How is it different from the Auto button in Lightroom?** Auto does not know how you edited this wedding. This plug-in learns from the photos you already corrected.
+
+**Does it work with the cloud version of Lightroom, or on a phone?** No, only with Lightroom Classic.
+
+**It says “Only 4 edited photos found, at least 10 are needed”.** Select your edited photos in Lightroom and press **Ctrl+S**, then run `learn` again. If you used `--label`, check that the text matches your label.
+
+**Can I go back?** Yes, with **Undo on selected photos** or `wae.exe undo`.
 
 ## Install from source
 

@@ -1,8 +1,8 @@
 <div dir="rtl">
 
-<h1 align="center">Wedding Auto Exposure لبرنامج Lightroom Classic</h1>
+<h1 align="center">Wedding Auto Exposure: ضبط التعريض وتوازن اللون الأبيض لصور الزفاف دفعة واحدة في Lightroom Classic</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure لبرنامج Lightroom Classic" width="100%"></p>
+<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure: ضبط التعريض وتوازن اللون الأبيض لصور الزفاف دفعة واحدة في Lightroom Classic" width="100%"></p>
 
 <div align="center">
 
@@ -23,6 +23,19 @@
 ## كيف تعمل
 
 ![1. Edit 2. Learn 3. Apply](images/steps.svg)
+
+## المتطلبات والاعتماديات
+
+| المطلوب | ضروري؟ | التفاصيل |
+|---|---|---|
+| Windows 10 أو 11 بنظام 64 بت | نعم | اختُبرت على Windows 11 |
+| Lightroom Classic | للإضافة | يستخدمها المطوّر على الإصدار 12.3. لا تعمل في نسخة Lightroom السحابية. |
+| صور RAW (مستشعر Bayer) أو DNG | نعم | 10 صور على الأقل عدّلتها بنفسك، والأفضل 50 |
+| ملفات XMP بجانب ملفات RAW | فقط مع `wae.exe` | احفظها من Lightroom بالضغط على **Ctrl+S** |
+| اتصال بالإنترنت | للتنزيل فقط | لا يُرفع أي شيء |
+| Python 3.12 أو أحدث و`rawpy` و`numpy` و`ExifRead` | عند التشغيل من المصدر فقط | يثبّت `build.ps1` المكتبات المذكورة في `requirements.txt`، إضافة إلى PyInstaller و`lupa` للبناء والاختبار |
+
+يحتوي ملف ZIP على كل ما يلزم، فلا حاجة إلى تثبيت Python.
 
 ## التثبيت
 
@@ -61,6 +74,23 @@
 - يجب أن يطابق `--label` نص التصنيف في Lightroom لديك. من دونه يتعلّم من كل صورة تغيّر تعريضها أو توازن لونها.
 - تُستثنى ملفات DNG لأن إعداداتها محفوظة داخل الملف. استخدم الإضافة لها.
 - احفظ ملفات XMP قبل Apply. الصورة التي لا تملك ملف XMP تحصل على ملف جديد بهذه القيم فقط، وقد تستبدل قراءته إعدادات أخرى في الكتالوج.
+
+## الاستخدام مع Claude Code أو Codex أو أي أداة ذكاء اصطناعي أخرى في الطرفية
+
+يشرح ملف [`AGENTS.md`](AGENTS.md) (بالإنجليزية) للوكيل كيف يستخدم `wae` بأمان. يقرؤه Codex تلقائيًا، ويقرؤه Claude Code من خلال `CLAUDE.md`. أما مع الأدوات الأخرى فاطلب منها قراءة `AGENTS.md` أولًا.
+
+<div dir="ltr">
+
+```powershell
+git clone https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure
+cd lightroom-wedding-auto-exposure
+```
+
+</div>
+
+شغّل أداتك داخل هذا المجلد، ثم الصق ما يلي:
+
+> اقرأ AGENTS.md. صور الزفاف موجودة في D:\Weddings\June 14، والصور التي عدّلتها تحمل التصنيف Red. تعلّم منها، واعرض عليّ أولًا نتيجة تشغيل تجريبي، واسألني قبل أن تكتب أي شيء.
 
 ## النتائج
 
@@ -115,6 +145,20 @@
 - تُستثنى ملفات JPEG وملفات RAW من المستشعرات غير Bayer، مثل Fujifilm X-Trans.
 - يُحفظ ما تعلّمته في `%APPDATA%\WeddingAutoExposure`، ولا يحذفه تحديث الإضافة.
 - ملف `engine.exe` غير موقّع، لذلك قد يعرض Windows تحذيرًا. يمكنك قراءة الكود هنا أو بناؤه بنفسك.
+
+## الأسئلة الشائعة
+
+**هل تُرفع صوري إلى الإنترنت؟** لا. كل شيء يعمل على حاسوبك.
+
+**هل تتغيّر ملفات RAW؟** لا. تغيّر الإضافة الإعدادات داخل كتالوج Lightroom فقط، ولا يكتب `wae.exe` سوى ملفات `.xmp`.
+
+**ما الفرق بينها وبين زر Auto في Lightroom؟** لا يعرف زر Auto كيف عدّلت صور هذا الزفاف، أما هذه الإضافة فتتعلّم من الصور التي صحّحتها.
+
+**هل تعمل مع نسخة Lightroom السحابية أو على الهاتف؟** لا، تعمل مع Lightroom Classic فقط.
+
+**تظهر الرسالة “Only 4 edited photos found, at least 10 are needed”.** حدّد صورك المعدّلة في Lightroom واضغط **Ctrl+S**، ثم شغّل `learn` من جديد. وإذا استخدمت `--label` فتأكد من أنه يطابق نص التصنيف لديك.
+
+**هل يمكنني التراجع؟** نعم، عبر **Undo on selected photos** أو `wae.exe undo`.
 
 ## التثبيت من المصدر
 

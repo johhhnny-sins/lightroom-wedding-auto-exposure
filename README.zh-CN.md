@@ -1,6 +1,6 @@
-<h1 align="center">Wedding Auto Exposure（Lightroom Classic 插件）</h1>
+<h1 align="center">Wedding Auto Exposure：在 Lightroom Classic 中批量调整婚礼照片的曝光和白平衡</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure（Lightroom Classic 插件）" width="100%"></p>
+<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure：在 Lightroom Classic 中批量调整婚礼照片的曝光和白平衡" width="100%"></p>
 
 <div align="center">
 
@@ -22,6 +22,19 @@
 ## 工作原理
 
 ![1. Edit 2. Learn 3. Apply](images/steps.svg)
+
+## 环境要求与依赖
+
+| 项目 | 是否必需 | 说明 |
+|---|---|---|
+| Windows 10 或 11（64 位） | 必需 | 已在 Windows 11 上测试 |
+| Lightroom Classic | 使用插件时需要 | 作者使用的是 12.3 版。云端版 Lightroom 无法运行。 |
+| RAW（拜耳传感器）或 DNG 照片 | 必需 | 其中至少 10 张已由你修好，最好有 50 张 |
+| RAW 旁边的 XMP 文件 | 仅 `wae.exe` 需要 | 在 Lightroom 中按 **Ctrl+S** 保存 |
+| 网络连接 | 仅下载时需要 | 不会上传任何内容 |
+| Python 3.12 或更高版本、`rawpy`、`numpy`、`ExifRead` | 仅从源代码安装时需要 | `build.ps1` 会安装 `requirements.txt` 中的库，以及打包和测试用的 PyInstaller 和 `lupa` |
+
+ZIP 已包含运行所需的一切，无需安装 Python。
 
 ## 安装
 
@@ -56,6 +69,19 @@ ZIP 中还有 `wae.exe`。它从 RAW 旁边的 `.xmp` 文件读取你的修图�
 - `--label` 必须与你的 Lightroom 中的标签文字一致。不加它时，会从所有改过曝光或白平衡的照片中学习。
 - DNG 会被跳过，因为它的设置保存在文件内部。请对它们使用插件。
 - 请在 Apply 之前保存 XMP。没有 XMP 的照片会得到一个只含这些数值的新文件，读取后可能替换目录中的其他设置。
+
+## 搭配 Claude Code、Codex 或其他 AI 命令行工具使用
+
+[`AGENTS.md`](AGENTS.md)（英文）写明了 AI 代理如何安全地使用 `wae`。Codex 会自动读取，Claude Code 通过 `CLAUDE.md` 读取；使用其他工具时，请先让它阅读 `AGENTS.md`。
+
+```powershell
+git clone https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure
+cd lightroom-wedding-auto-exposure
+```
+
+在该文件夹中启动你的工具，然后粘贴：
+
+> 请阅读 AGENTS.md。婚礼照片在 D:\Weddings\June 14，我修好的照片带有 Red 标签。请从这些照片中学习，先给我看模拟结果，写入任何内容之前先问我。
 
 ## 测试结果
 
@@ -110,6 +136,20 @@ ZIP 中还有 `wae.exe`。它从 RAW 旁边的 `.xmp` 文件读取你的修图�
 - 跳过 JPEG，以及非拜耳传感器的 RAW，例如富士 X-Trans。
 - 学习数据保存在 `%APPDATA%\WeddingAutoExposure`，更新插件不会删除。
 - `engine.exe` 没有数字签名，Windows 可能显示警告。你可以在这里阅读代码，或自行构建。
+
+## 常见问题
+
+**会上传我的照片吗？** 不会，全部在你的电脑上运行。
+
+**会修改 RAW 文件吗？** 不会。插件只更改 Lightroom 目录中的设置，`wae.exe` 只写入 `.xmp` 文件。
+
+**和 Lightroom 自带的“自动”按钮有什么区别？** “自动”不知道你是怎么修这场婚礼的，而本插件会从你已经修好的照片中学习。
+
+**云端版 Lightroom 或手机上能用吗？** 不能，只支持 Lightroom Classic。
+
+**提示“Only 4 edited photos found, at least 10 are needed”怎么办？** 在 Lightroom 中选中修好的照片，按 **Ctrl+S**，再运行一次 `learn`。如果用了 `--label`，请确认它与你的标签文字一致。
+
+**可以还原吗？** 可以，使用 **Undo on selected photos** 或 `wae.exe undo`。
 
 ## 从源代码安装
 

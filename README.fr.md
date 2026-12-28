@@ -1,6 +1,6 @@
-<h1 align="center">Wedding Auto Exposure pour Lightroom Classic</h1>
+<h1 align="center">Wedding Auto Exposure : exposition et balance des blancs par lot dans Lightroom Classic pour les photos de mariage</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure pour Lightroom Classic" width="100%"></p>
+<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure : exposition et balance des blancs par lot dans Lightroom Classic pour les photos de mariage" width="100%"></p>
 
 <div align="center">
 
@@ -22,6 +22,19 @@ Un plug-in gratuit qui apprend **l’exposition et la balance des blancs** à pa
 ## Fonctionnement
 
 ![1. Edit 2. Learn 3. Apply](images/steps.svg)
+
+## Prérequis et dépendances
+
+| Élément | Obligatoire ? | Détails |
+|---|---|---|
+| Windows 10 ou 11, 64 bits | Oui | Testé sous Windows 11 |
+| Lightroom Classic | Pour le plug-in | L’auteur l’utilise avec la version 12.3. Il ne fonctionne pas dans la version cloud de Lightroom. |
+| Photos RAW (capteur Bayer) ou DNG | Oui | Au moins 10 déjà retouchées par vous, 50 dans l’idéal |
+| Fichiers XMP à côté des RAW | Pour `wae.exe` uniquement | À enregistrer depuis Lightroom avec **Ctrl+S** |
+| Connexion Internet | Pour le téléchargement uniquement | Rien n’est envoyé en ligne |
+| Python 3.12 ou plus récent, `rawpy`, `numpy`, `ExifRead` | Depuis les sources uniquement | `build.ps1` installe les bibliothèques de `requirements.txt`, ainsi que PyInstaller et `lupa` pour la compilation et les tests |
+
+Le ZIP contient déjà tout le nécessaire : inutile d’installer Python.
 
 ## Installation
 
@@ -56,6 +69,19 @@ Le ZIP contient aussi `wae.exe`. Il lit vos retouches dans les fichiers `.xmp` p
 - `--label` doit correspondre au texte du libellé dans votre Lightroom. Sans lui, toutes les photos dont l’exposition ou la balance des blancs a changé servent à l’apprentissage.
 - Les DNG sont ignorés, car leurs réglages sont dans le fichier. Utilisez le plug-in pour eux.
 - Enregistrez les XMP avant Apply. Une photo sans XMP reçoit un nouveau fichier avec ces seules valeurs, et sa lecture peut remplacer d’autres réglages du catalogue.
+
+## Avec Claude Code, Codex ou une autre IA en ligne de commande
+
+[`AGENTS.md`](AGENTS.md) (en anglais) explique à l’agent comment utiliser `wae` sans risque. Codex le lit automatiquement et Claude Code le charge par `CLAUDE.md`. Avec un autre outil, demandez-lui d’abord de lire `AGENTS.md`.
+
+```powershell
+git clone https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure
+cd lightroom-wedding-auto-exposure
+```
+
+Lancez votre outil dans ce dossier, puis collez :
+
+> Lis AGENTS.md. Mes photos de mariage sont dans D:\Weddings\June 14 et celles que j’ai retouchées portent le libellé Red. Apprends à partir de celles-ci, montre-moi d’abord une simulation et demande-moi mon accord avant d’écrire quoi que ce soit.
 
 ## Résultats
 
@@ -110,6 +136,20 @@ Choisissez Aftershoot si vous voulez le tri, la retouche beauté ou une retouche
 - Les JPEG sont ignorés, tout comme les RAW de capteurs non Bayer, par exemple Fujifilm X-Trans.
 - Ce qui est appris reste dans `%APPDATA%\WeddingAutoExposure`. Une mise à jour du plug-in ne l’efface pas.
 - `engine.exe` n’est pas signé : Windows peut afficher un avertissement. Vous pouvez lire le code ici ou le compiler vous-même.
+
+## Questions fréquentes
+
+**Mes photos sont-elles envoyées en ligne ?** Non. Tout se passe sur votre PC.
+
+**Mes fichiers RAW sont-ils modifiés ?** Non. Le plug-in change les réglages dans le catalogue Lightroom et `wae.exe` n’écrit que des fichiers `.xmp`.
+
+**Quelle différence avec le bouton Auto de Lightroom ?** Auto ignore comment vous avez retouché ce mariage. Le plug-in apprend des photos que vous avez déjà corrigées.
+
+**Fonctionne-t-il avec la version cloud de Lightroom ou sur téléphone ?** Non, seulement avec Lightroom Classic.
+
+**Le message « Only 4 edited photos found, at least 10 are needed » s’affiche.** Sélectionnez vos photos retouchées dans Lightroom, appuyez sur **Ctrl+S**, puis relancez `learn`. Si vous utilisez `--label`, vérifiez qu’il correspond au texte de votre libellé.
+
+**Puis-je revenir en arrière ?** Oui, avec **Undo on selected photos** ou `wae.exe undo`.
 
 ## Installer depuis les sources
 

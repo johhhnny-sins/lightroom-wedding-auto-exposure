@@ -1,6 +1,6 @@
-<h1 align="center">Wedding Auto Exposure pentru Lightroom Classic</h1>
+<h1 align="center">Wedding Auto Exposure: expunere și balans de alb pentru toată nunta, în Lightroom Classic</h1>
 
-<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure pentru Lightroom Classic" width="100%"></p>
+<p align="center"><img src="images/banner.svg" alt="Wedding Auto Exposure: expunere și balans de alb pentru toată nunta, în Lightroom Classic" width="100%"></p>
 
 <div align="center">
 
@@ -22,6 +22,19 @@ Un plugin gratuit care învață **expunerea și temperatura de culoare** din po
 ## Cum funcționează
 
 ![1. Edit 2. Learn 3. Apply](images/steps.svg)
+
+## Cerințe și dependențe
+
+| Ce | Obligatoriu? | Detalii |
+|---|---|---|
+| Windows 10 sau 11, pe 64 de biți | Da | Testat pe Windows 11 |
+| Lightroom Classic | Pentru plugin | Autorul îl folosește pe versiunea 12.3. În Lightroom-ul din cloud nu merge. |
+| Poze RAW (senzor Bayer) sau DNG | Da | Minimum 10 editate deja de tine, ideal 50 |
+| Fișiere XMP lângă RAW-uri | Doar pentru `wae.exe` | Le salvezi din Lightroom cu **Ctrl+S** |
+| Internet | Doar la descărcare | Nu se încarcă nimic |
+| Python 3.12 sau mai nou, `rawpy`, `numpy`, `ExifRead` | Doar din surse | `build.ps1` instalează bibliotecile din `requirements.txt`, plus PyInstaller și `lupa` pentru împachetare și teste |
+
+ZIP-ul are deja tot ce îi trebuie: nu instalezi Python.
 
 ## Instalare
 
@@ -56,6 +69,19 @@ Un plugin gratuit care învață **expunerea și temperatura de culoare** din po
 - `--label` trebuie să fie exact textul etichetei din Lightroom-ul tău. Fără el, învață din toate pozele cu expunerea sau temperatura schimbată.
 - Fișierele DNG sunt sărite, pentru că își țin reglajele în interior. Pentru ele folosește pluginul.
 - Salvează fișierele XMP înainte de Apply. O poză fără XMP primește un fișier nou doar cu aceste valori, iar citirea lui poate înlocui alte reglaje din catalog.
+
+## Cu Claude Code, Codex sau alt AI din terminal
+
+[`AGENTS.md`](AGENTS.md) (în engleză) îi explică agentului cum folosește `wae` în siguranță. Codex îl citește singur, iar Claude Code îl încarcă prin `CLAUDE.md`. În orice alt program, cere-i întâi să citească `AGENTS.md`.
+
+```powershell
+git clone https://github.com/johhhnny-sins/lightroom-wedding-auto-exposure
+cd lightroom-wedding-auto-exposure
+```
+
+Pornește programul în folderul acela, apoi lipește:
+
+> Citește AGENTS.md. Pozele de la nuntă sunt în D:\Weddings\June 14, iar cele editate de mine au eticheta Red. Învață din ele, arată-mi întâi o simulare și întreabă-mă înainte să scrii ceva.
 
 ## Rezultate
 
@@ -110,6 +136,20 @@ Alege Aftershoot dacă vrei selecție, retuș sau editare completă într-o sing
 - Fișierele JPEG sunt sărite. La fel și RAW-urile de la senzori care nu sunt Bayer, cum e Fujifilm X-Trans.
 - Ce a învățat rămâne în `%APPDATA%\WeddingAutoExposure`. Actualizarea pluginului nu șterge nimic de acolo.
 - `engine.exe` nu e semnat, deci Windows poate afișa un avertisment. Poți citi codul aici sau îl poți construi singur.
+
+## Întrebări frecvente
+
+**Îmi încarcă pozele undeva?** Nu. Totul rulează pe PC-ul tău.
+
+**Modifică fișierele RAW?** Nu. Pluginul schimbă reglajele din catalogul Lightroom, iar `wae.exe` scrie doar fișiere `.xmp`.
+
+**Prin ce diferă de butonul Auto din Lightroom?** Auto nu știe cum ai editat nunta asta. Pluginul învață din pozele pe care le-ai corectat deja.
+
+**Merge cu Lightroom din cloud sau pe telefon?** Nu, doar cu Lightroom Classic.
+
+**Scrie „Only 4 edited photos found, at least 10 are needed”.** Selectează pozele editate în Lightroom, apasă **Ctrl+S** și rulează din nou `learn`. Dacă ai folosit `--label`, verifică să fie exact textul etichetei tale.
+
+**Pot reveni la cum era?** Da, cu **Undo on selected photos** sau `wae.exe undo`.
 
 ## Instalare din surse
 
