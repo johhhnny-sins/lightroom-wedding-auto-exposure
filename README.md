@@ -167,6 +167,8 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 Tell me in an [issue](../../issues) which camera and Lightroom version you use, and the two EV numbers shown after Learn. Please do not post clients’ photos.
 
+Questions or ideas? Ask in [Discussions](../../discussions).
+
 ## License
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Free, including for your own paid photo and video work. To sell it, offer it as a service or build it into a commercial product, ask first in an [issue](../../issues). Some ideas come from [Calotype](https://github.com/tobiashaas/Calotype); see [NOTICE](NOTICE). Independent project, not affiliated with Adobe.

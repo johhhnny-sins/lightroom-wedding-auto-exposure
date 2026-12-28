@@ -167,6 +167,8 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 [issue](../../issues) में अपना कैमरा, Lightroom का संस्करण और Learn के बाद दिखने वाले दोनों EV मान बताएँ। कृपया ग्राहकों की फ़ोटो पोस्ट न करें।
 
+कोई सवाल या सुझाव है? [Discussions](../../discussions) में लिखें।
+
 ## लाइसेंस
 
 [PolyForm Noncommercial 1.0.0](LICENSE)। मुफ़्त, आपके अपने सशुल्क फ़ोटो और वीडियो काम के लिए भी। इसे बेचने, सेवा के रूप में देने या किसी व्यावसायिक उत्पाद में शामिल करने से पहले [issue](../../issues) में पूछें।  कुछ विचार [Calotype](https://github.com/tobiashaas/Calotype) से लिए गए हैं; देखें [NOTICE](NOTICE)। स्वतंत्र प्रोजेक्ट, Adobe से कोई संबंध नहीं।

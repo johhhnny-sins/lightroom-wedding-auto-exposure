@@ -180,6 +180,8 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 أخبرني في [issue](../../issues) بنوع كاميرتك وإصدار Lightroom وقيمتي EV الظاهرتين بعد Learn. يُرجى عدم نشر صور العملاء.
 
+لديك سؤال أو فكرة؟ اكتب في [Discussions](../../discussions).
+
 ## الترخيص
 
 [PolyForm Noncommercial 1.0.0](LICENSE). مجاني، حتى لأعمالك المدفوعة في التصوير الفوتوغرافي والفيديو. لبيعه أو تقديمه كخدمة أو دمجه في منتج تجاري، اسأل أولًا عبر [issue](../../issues). بعض الأفكار مأخوذة من [Calotype](https://github.com/tobiashaas/Calotype)؛ راجع [NOTICE](NOTICE). مشروع مستقل لا علاقة له بشركة Adobe.

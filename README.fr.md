@@ -167,6 +167,8 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 Indiquez dans une [issue](../../issues) votre boîtier, votre version de Lightroom et les deux valeurs EV affichées après Learn. Merci de ne pas publier de photos de clients.
 
+Une question ou une idée ? Écrivez dans [Discussions](../../discussions).
+
 ## Licence
 
 [PolyForm Noncommercial 1.0.0](LICENSE). Gratuit, y compris pour vos propres prestations photo et vidéo payantes. Pour le vendre, le proposer comme service ou l’intégrer à un produit commercial, demandez d’abord dans une [issue](../../issues). Certaines idées viennent de [Calotype](https://github.com/tobiashaas/Calotype) ; voir [NOTICE](NOTICE). Projet indépendant, sans lien avec Adobe.

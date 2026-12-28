@@ -167,6 +167,8 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 
 카메라, Lightroom 버전, Learn 뒤에 표시되는 두 EV 값을 [issue](../../issues)로 알려 주세요. 고객 사진은 올리지 마세요.
 
+질문이나 아이디어는 [Discussions](../../discussions)에 남겨 주세요.
+
 ## 라이선스
 
 [PolyForm Noncommercial 1.0.0](LICENSE). 본인의 유료 사진·영상 작업을 포함해 무료로 사용할 수 있습니다. 판매, 서비스 제공 또는 상용 제품에 포함하려면 먼저 [issue](../../issues)로 문의해 주세요. 일부 아이디어는 [Calotype](https://github.com/tobiashaas/Calotype)에서 얻었습니다([NOTICE](NOTICE)). Adobe와 관련 없는 독립 프로젝트입니다.
