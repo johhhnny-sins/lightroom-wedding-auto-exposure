@@ -19,6 +19,8 @@ Un plugin gratuit care învață **expunerea și temperatura de culoare** din po
 > [!NOTE]
 > **Versiune de început (0.1).** Încearcă întâi pe câteva poze. Orice schimbare se poate anula.
 
+![Demo: Wedding Auto Exposure](images/demo.gif)
+
 ## Cum funcționează
 
 ![1. Edit 2. Learn 3. Apply](images/steps.png)
@@ -162,6 +164,17 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 ```
 
 → `build\zip\WeddingAutoExposure.lrplugin`
+
+## Alte unelte gratuite
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.ro.md): Copiază cardurile SD pe două discuri și verifică fiecare fișier
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.ro.md): Găsește pozele RAW pe care nu le-ai exportat și le mută separat
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.ro.md): Face pozele JPG livrate de vreo trei ori mai mici, cu anulare
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.ro.md): Copiază pozele de pe un telefon Android pe PC prin USB, cu verificare
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.ro.md): Oprește aplicațiile inutile de pe Android prin ADB, fără root, reversibil
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.ro.md): Eliberează memorie pe un televizor LG webOS cu root
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.ro.md): Transformă radioul străin în text pe PC-ul tău, cu server MCP pentru Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.ro.md): Păstrează în Git istoricul paginilor și articolelor WordPress
 
 ## Contribuie
 

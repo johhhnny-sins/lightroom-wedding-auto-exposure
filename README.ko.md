@@ -19,6 +19,8 @@
 > [!NOTE]
 > **초기 버전(0.1)입니다.** 먼저 사진 몇 장으로 시험해 보세요. 모든 변경은 되돌릴 수 있습니다.
 
+![데모: Wedding Auto Exposure](images/demo.gif)
+
 ## 작동 방식
 
 ![1. Edit 2. Learn 3. Apply](images/steps.png)
@@ -162,6 +164,17 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 ```
 
 → `build\zip\WeddingAutoExposure.lrplugin`
+
+## 다른 무료 도구
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive/blob/main/README.ko.md): SD 카드를 두 드라이브에 복사하고 모든 파일을 검증
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup/blob/main/README.ko.md): 내보내지 않은 RAW 사진을 찾아 따로 옮기기
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker/blob/main/README.ko.md): 납품한 JPG 사진을 약 3분의 1 크기로 축소, 되돌리기 가능
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup/blob/main/README.ko.md): Android 휴대폰 사진을 USB로 PC에 복사하고 검증
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android/blob/main/README.ko.md): ADB로 Android 불필요한 앱 비활성화, 루팅 불필요, 되돌리기 가능
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv/blob/main/README.ko.md): 루팅된 LG webOS TV의 메모리 확보
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator/blob/main/README.ko.md): 외국 라디오를 PC에서 텍스트로 변환, Claude용 MCP 서버 포함
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup/blob/main/README.ko.md): WordPress 페이지와 글의 변경 기록을 Git에 저장
 
 ## 기여하기
 

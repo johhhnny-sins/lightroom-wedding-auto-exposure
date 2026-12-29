@@ -19,6 +19,8 @@ A free plug-in that learns **exposure and white balance** from the photos you al
 > [!NOTE]
 > **Early version (0.1).** Try it on a few photos first. Every change can be undone.
 
+![Demo: Wedding Auto Exposure](images/demo.gif)
+
 ## How it works
 
 ![1. Edit 2. Learn 3. Apply](images/steps.png)
@@ -162,6 +164,17 @@ powershell -ExecutionPolicy Bypass -File build.ps1
 ```
 
 → `build\zip\WeddingAutoExposure.lrplugin`
+
+## More free tools
+
+- [SD Archive](https://github.com/johhhnny-sins/sd-archive): Copy SD cards to two drives and verify every file
+- [RAW Cleanup](https://github.com/johhhnny-sins/raw-cleanup): Find the RAW photos you never exported and move them aside
+- [Photo Archive Shrinker](https://github.com/johhhnny-sins/photo-archive-shrinker): Make delivered JPG photos about three times smaller, with undo
+- [Android Photo Backup](https://github.com/johhhnny-sins/android-photo-backup): Copy photos from an Android phone to a PC over USB, verified
+- [Debloat Android](https://github.com/johhhnny-sins/debloat-android): Turn off Android bloatware over ADB, no root, reversible
+- [Debloat LG TV](https://github.com/johhhnny-sins/debloat-lg-tv): Free up memory on a rooted LG webOS TV
+- [Live Radio Translator](https://github.com/johhhnny-sins/live-radio-translator): Turn foreign radio into text on your PC, with an MCP server for Claude
+- [WordPress Git Backup](https://github.com/johhhnny-sins/wordpress-git-backup): Keep the history of your WordPress pages and posts in Git
 
 ## Contributing
 

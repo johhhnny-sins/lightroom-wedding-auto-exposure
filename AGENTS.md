@@ -43,3 +43,5 @@ Undo: `wae undo "FOLDER"`, then read the metadata again in Lightroom.
 - Tests need `requirements.txt` plus `lupa==2.9`: `python -B tests\test_engine.py`, `tests\test_cli.py`, `tests\test_plugin.py`.
 - `build.ps1` runs the tests and builds the ZIP.
 - The README exists in 9 languages. Change all of them together.
+- `images/demo.gif` is a 10 to 15 second recording of real output. Record it again when the output changes.
+- “More free tools” lists the author’s other public tools. When a new one is published, add it here, in all 9 languages.
