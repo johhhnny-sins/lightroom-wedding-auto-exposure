@@ -112,12 +112,12 @@ Probé Aftershoot y una versión anterior de este plug-in en varias bodas. En ex
 |  | Este plug-in | Aftershoot Edit |
 |---|---|---|
 | **Precio** | Gratis, código incluido | Desde 30 $ al mes |
-| **Fotos para aprender tu estilo** | 10, idealmente 50, de la boda actual | Mínimo 2500, idealmente 5000 |
+| **Fotos para aprender tu estilo** | 10, idealmente 50, de la boda actual | De 2500 a 5000 para un perfil Professional; ninguna para uno Instant |
 | **Qué ajusta** | Exposición, temperatura, matiz | Edición completa, además de recorte, enderezado y máscaras |
 | **Selección y retoque** | No | Sí, en otros planes |
 | **Funciona con** | Lightroom Classic o archivos XMP | Lightroom, Capture One y otros |
 | **Sistema** | Windows; Mac sin probar | Windows y Mac |
-| **Las fotos se quedan en tu equipo** | Sí | Sí |
+| **Las fotos se quedan en tu equipo** | Sí | Sí al editar; el perfil Professional se crea en línea |
 
 Elige Aftershoot si quieres selección, retoque o una edición completa en una sola aplicación. Los datos de Aftershoot provienen de sus páginas de [precios](https://aftershoot.com/pricing/) y [ayuda](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile), consultadas el 27 de diciembre de 2026.
 
@@ -126,10 +126,10 @@ Elige Aftershoot si quieres selección, retoque o una edición completa en una s
 | Herramienta | Precio |
 |---|---|
 | **Este plug-in** | **$0** |
-| [Imagen AI](https://imagen-ai.com/pricing) | $50, más $7 al mes |
+| [Imagen AI](https://imagen-ai.com/pricing) | $50; las primeras 1.000 ediciones son gratis |
 | [Aftershoot Edit](https://aftershoot.com/pricing/) | Desde $30 al mes |
 
-Comprobado el 30 de diciembre de 2026. Imagen: pago por uso, $0.05 por foto. Imagen y Aftershoot hacen una edición completa; este plug-in ajusta solo la exposición y el balance de blancos.
+Comprobado el 30 de diciembre de 2026. Imagen: pago por uso, $0.05 por foto. Su mínimo mensual de $7 se suma a tu saldo. Imagen y Aftershoot hacen una edición completa; este plug-in ajusta solo la exposición y el balance de blancos.
 
 ## Qué se ha probado
 

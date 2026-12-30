@@ -112,12 +112,12 @@ cd lightroom-wedding-auto-exposure
 |  | 本插件 | Aftershoot Edit |
 |---|---|---|
 | **价格** | 免费、代码公开 | 每月 30 美元起 |
-| **学习你的风格所需照片** | 当前婚礼的 10 张，最好 50 张 | 至少 2,500 张，最好 5,000 张 |
+| **学习你的风格所需照片** | 当前婚礼的 10 张，最好 50 张 | Professional 配置需要 2,500 到 5,000 张；Instant 配置不需要 |
 | **调整内容** | 曝光、色温、色调 | 完整修图，以及裁剪、拉直和蒙版 |
 | **选片和人像修饰** | 无 | 有，属于其他套餐 |
 | **适用于** | Lightroom Classic 或 XMP 文件 | Lightroom、Capture One 等 |
 | **系统** | Windows；Mac 未测试 | Windows 和 Mac |
-| **照片保留在你的电脑上** | 是 | 是 |
+| **照片保留在你的电脑上** | 是 | 修图时是；Professional 配置需联网创建 |
 
 如果你想在一个应用里完成选片、修饰或整套修图，请选择 Aftershoot。其信息来自官方[价格](https://aftershoot.com/pricing/)和[帮助](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile)页面，查阅于 2026 年 12 月 27 日。
 
@@ -126,10 +126,10 @@ cd lightroom-wedding-auto-exposure
 | 工具 | 价格 |
 |---|---|
 | **本插件** | **$0** |
-| [Imagen AI](https://imagen-ai.com/pricing) | $50，另加每月 $7 |
+| [Imagen AI](https://imagen-ai.com/pricing) | $50；前 1,000 次修图免费 |
 | [Aftershoot Edit](https://aftershoot.com/pricing/) | 每月 $30 起 |
 
-核对日期：2026 年 12 月 30 日。Imagen 按量付费，每张 $0.05。Imagen 和 Aftershoot 会完成整套修图；本插件只调整曝光和白平衡。
+核对日期：2026 年 12 月 30 日。Imagen 按量付费，每张 $0.05；每月最低 $7 会计入你的余额。Imagen 和 Aftershoot 会完成整套修图；本插件只调整曝光和白平衡。
 
 ## 已测试的内容
 

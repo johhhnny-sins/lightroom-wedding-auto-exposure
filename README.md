@@ -112,12 +112,12 @@ I tested Aftershoot and an earlier version of this plug-in on several weddings. 
 |  | This plug-in | Aftershoot Edit |
 |---|---|---|
 | **Price** | Free, code included | From $30 a month |
-| **Photos needed to learn your style** | 10, ideally 50, from the current wedding | At least 2,500, ideally 5,000 |
+| **Photos needed to learn your style** | 10, ideally 50, from the current wedding | 2,500 to 5,000 for a Professional profile, none for an Instant one |
 | **What it adjusts** | Exposure, temperature, tint | A full edit, plus crop, straighten and masks |
 | **Culling and retouching** | No | Yes, in other plans |
 | **Works with** | Lightroom Classic, or XMP files | Lightroom, Capture One and others |
 | **System** | Windows; Mac not tested | Windows and Mac |
-| **Photos stay on your computer** | Yes | Yes |
+| **Photos stay on your computer** | Yes | Yes when editing; a Professional profile is built online |
 
 Choose Aftershoot if you want culling, retouching or a complete edit in one app. Aftershoot details come from its [pricing](https://aftershoot.com/pricing/) and [help](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile) pages, checked on 27 December 2026.
 
@@ -126,10 +126,10 @@ Choose Aftershoot if you want culling, retouching or a complete edit in one app.
 | Tool | Price |
 |---|---|
 | **This plug-in** | **$0** |
-| [Imagen AI](https://imagen-ai.com/pricing) | $50, plus $7 a month |
+| [Imagen AI](https://imagen-ai.com/pricing) | $50; your first 1,000 edits are free |
 | [Aftershoot Edit](https://aftershoot.com/pricing/) | From $30 a month |
 
-Checked on 30 December 2026. Imagen: pay as you go, $0.05 per photo. Imagen and Aftershoot make a complete edit; this plug-in sets only exposure and white balance.
+Checked on 30 December 2026. Imagen: pay as you go, $0.05 per photo. Its $7 monthly minimum is added to your credit. Imagen and Aftershoot make a complete edit; this plug-in sets only exposure and white balance.
 
 ## What has been tested
 

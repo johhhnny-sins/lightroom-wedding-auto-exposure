@@ -112,12 +112,12 @@ Am testat Aftershoot și o versiune anterioară a acestui plugin la mai multe nu
 |  | Acest plugin | Aftershoot Edit |
 |---|---|---|
 | **Preț** | Gratuit, cu codul inclus | De la 30 $ pe lună |
-| **Poze necesare ca să-ți învețe stilul** | 10, ideal 50, din nunta curentă | Minimum 2.500, ideal 5.000 |
+| **Poze necesare ca să-ți învețe stilul** | 10, ideal 50, din nunta curentă | Între 2.500 și 5.000 pentru un profil Professional, niciuna pentru unul Instant |
 | **Ce reglează** | Expunere, temperatură, tentă | Editare completă, plus crop, îndreptare și măști |
 | **Selecție și retuș** | Nu | Da, în alte abonamente |
 | **Merge cu** | Lightroom Classic sau fișiere XMP | Lightroom, Capture One și altele |
 | **Sistem** | Windows; Mac netestat | Windows și Mac |
-| **Pozele rămân pe calculatorul tău** | Da | Da |
+| **Pozele rămân pe calculatorul tău** | Da | Da, la editare; profilul Professional se face online |
 
 Alege Aftershoot dacă vrei selecție, retuș sau editare completă într-o singură aplicație. Datele despre Aftershoot vin din paginile lor de [prețuri](https://aftershoot.com/pricing/) și [ajutor](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile), verificate pe 27 decembrie 2026.
 
@@ -126,10 +126,10 @@ Alege Aftershoot dacă vrei selecție, retuș sau editare completă într-o sing
 | Unealtă | Preț |
 |---|---|
 | **Pluginul acesta** | **$0** |
-| [Imagen AI](https://imagen-ai.com/pricing) | 50 $, plus 7 $ pe lună |
+| [Imagen AI](https://imagen-ai.com/pricing) | 50 $; primele 1.000 de editări sunt gratuite |
 | [Aftershoot Edit](https://aftershoot.com/pricing/) | De la 30 $ pe lună |
 
-Verificat pe 30 decembrie 2026. Imagen: plată la utilizare, 0,05 $ pe poză. Imagen și Aftershoot fac o editare completă; pluginul acesta reglează doar expunerea și balansul de alb.
+Verificat pe 30 decembrie 2026. Imagen: plată la utilizare, 0,05 $ pe poză. Minimul lunar de 7 $ se adaugă la creditul tău. Imagen și Aftershoot fac o editare completă; pluginul acesta reglează doar expunerea și balansul de alb.
 
 ## Ce s-a testat
 

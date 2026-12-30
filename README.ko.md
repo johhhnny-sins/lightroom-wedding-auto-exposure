@@ -112,12 +112,12 @@ cd lightroom-wedding-auto-exposure
 |  | 이 플러그인 | Aftershoot Edit |
 |---|---|---|
 | **가격** | 무료, 코드 공개 | 월 30달러부터 |
-| **스타일 학습에 필요한 사진** | 현재 결혼식의 10장, 가능하면 50장 | 최소 2,500장, 가능하면 5,000장 |
+| **스타일 학습에 필요한 사진** | 현재 결혼식의 10장, 가능하면 50장 | Professional 프로필은 2,500~5,000장, Instant는 필요 없음 |
 | **조정 항목** | 노출, 색온도, 색조 | 전체 보정과 자르기, 수평 맞춤, 마스크 |
 | **셀렉과 리터칭** | 없음 | 있음(다른 요금제) |
 | **지원 대상** | Lightroom Classic 또는 XMP 파일 | Lightroom, Capture One 등 |
 | **운영체제** | Windows, Mac은 테스트 안 함 | Windows와 Mac |
-| **사진이 내 컴퓨터에 남음** | 예 | 예 |
+| **사진이 내 컴퓨터에 남음** | 예 | 보정할 때는 예. Professional 프로필은 온라인에서 만듭니다 |
 
 셀렉, 리터칭, 전체 보정을 한 앱에서 하려면 Aftershoot를 선택하세요. Aftershoot 정보는 공식 [요금](https://aftershoot.com/pricing/) 및 [도움말](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile) 페이지에서 2026년 12월 27일에 확인했습니다.
 
@@ -126,10 +126,10 @@ cd lightroom-wedding-auto-exposure
 | 도구 | 가격 |
 |---|---|
 | **이 플러그인** | **$0** |
-| [Imagen AI](https://imagen-ai.com/pricing) | $50, 매월 $7 별도 |
+| [Imagen AI](https://imagen-ai.com/pricing) | $50, 처음 1,000장은 무료 |
 | [Aftershoot Edit](https://aftershoot.com/pricing/) | 월 $30부터 |
 
-2026년 12월 30일에 확인했습니다. Imagen은 사용한 만큼 내며 장당 $0.05입니다. Imagen과 Aftershoot는 전체 보정을 하고, 이 플러그인은 노출과 화이트 밸런스만 맞춥니다.
+2026년 12월 30일에 확인했습니다. Imagen은 사용한 만큼 내며 장당 $0.05입니다. 월 최소 요금 $7는 크레딧으로 적립됩니다. Imagen과 Aftershoot는 전체 보정을 하고, 이 플러그인은 노출과 화이트 밸런스만 맞춥니다.
 
 ## 테스트 현황
 
