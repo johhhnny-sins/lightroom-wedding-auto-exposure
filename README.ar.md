@@ -18,6 +18,12 @@
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/%D8%A7%D8%AA%D8%B1%D9%83_%D8%A5%D9%83%D8%B1%D8%A7%D9%85%D9%8A%D8%A9-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="اترك إكرامية" height="46"></a>
 </p>
 
+**لماذا هذه الأداة**
+
+- **تتعلم من هذا الزفاف**: تكفي من 10 إلى 50 صورة معدّلة
+- **خصوصية تامة**: لا يُرفع شيء، ولا حتى للتعلم
+- **مجانية مع تراجع خاص بها**: تعمل أيضًا من سطر الأوامر على ملفات XMP
+
 > **إصدار أولي (0.1).** جرّبها أولًا على بضع صور. يمكن التراجع عن كل تغيير.
 
 ![عرض توضيحي: Wedding Auto Exposure](images/demo.gif)

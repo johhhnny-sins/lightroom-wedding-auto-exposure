@@ -16,6 +16,12 @@ Un plug-in gratuito que aprende la **exposición y el balance de blancos** de la
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Deja_una_propina-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Deja una propina" height="46"></a>
 </p>
 
+**Por qué esta**
+
+- **Aprende de esta boda**: bastan de 10 a 50 fotos editadas
+- **Privado**: no se sube nada, ni siquiera para aprender
+- **Gratis y con su propio deshacer**: también funciona desde la línea de comandos, con archivos XMP
+
 > [!NOTE]
 > **Versión inicial (0.1).** Pruébalo primero con unas pocas fotos. Todos los cambios se pueden deshacer.
 

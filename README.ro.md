@@ -16,6 +16,12 @@ Un plugin gratuit care învață **expunerea și temperatura de culoare** din po
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Las%C4%83_un_bac%C8%99i%C8%99-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Lasă un bacșiș" height="46"></a>
 </p>
 
+**De ce asta**
+
+- **Învață din nunta asta**: ajung între 10 și 50 de poze editate
+- **Privat**: nimic nu pleacă de pe calculator, nici la învățare
+- **Gratuit, cu anulare proprie**: merge și din linia de comandă, pe fișiere XMP
+
 > [!NOTE]
 > **Versiune de început (0.1).** Încearcă întâi pe câteva poze. Orice schimbare se poate anula.
 

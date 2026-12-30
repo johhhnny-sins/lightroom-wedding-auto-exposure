@@ -16,6 +16,12 @@
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/%E3%83%81%E3%83%83%E3%83%97%E3%82%92%E9%80%81%E3%82%8B-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="チップを送る" height="46"></a>
 </p>
 
+**選ぶ理由**
+
+- **その結婚式から学習**：編集済みの写真 10～50 枚で足ります
+- **プライバシー重視**：学習時も含め、何もアップロードしません
+- **無料で、独自の取り消し機能付き**：コマンドラインから XMP ファイルにも使えます
+
 > [!NOTE]
 > **初期バージョン（0.1）です。** まず数枚で試してください。変更はすべて元に戻せます。
 

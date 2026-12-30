@@ -16,6 +16,12 @@
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/%E6%89%93%E8%B5%8F%E6%94%AF%E6%8C%81-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="打赏支持" height="46"></a>
 </p>
 
+**为什么选它**
+
+- **从这场婚礼中学习**：10 到 50 张修好的照片就够了
+- **保护隐私**：不会上传任何内容，学习时也不会
+- **免费，自带撤销功能**：也可通过命令行处理 XMP 文件
+
 > [!NOTE]
 > **早期版本（0.1）。** 请先用少量照片试用。所有更改都可以撤销。
 

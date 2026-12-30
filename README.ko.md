@@ -16,6 +16,12 @@
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/%ED%8C%81_%EB%B3%B4%EB%82%B4%EA%B8%B0-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="팁 보내기" height="46"></a>
 </p>
 
+**이 도구를 고르는 이유**
+
+- **이번 결혼식에서 학습**: 보정한 사진 10~50장이면 충분합니다
+- **비공개**: 학습할 때도 아무것도 업로드하지 않습니다
+- **무료, 자체 되돌리기 포함**: 명령줄에서 XMP 파일에도 쓸 수 있습니다
+
 > [!NOTE]
 > **초기 버전(0.1)입니다.** 먼저 사진 몇 장으로 시험해 보세요. 모든 변경은 되돌릴 수 있습니다.
 

@@ -16,6 +16,12 @@ A free plug-in that learns **exposure and white balance** from the photos you al
 <a href="https://buy.stripe.com/5kQ8wQ01hbys7MVbGQ5wI01"><img src="https://img.shields.io/badge/Leave_a_tip-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Leave a tip" height="46"></a>
 </p>
 
+**Why this one**
+
+- **Learns from this wedding**: 10 to 50 edited photos are enough
+- **Private**: nothing is uploaded, not even for learning
+- **Free, with its own undo**: also works from the command line, on XMP files
+
 > [!NOTE]
 > **Early version (0.1).** Try it on a few photos first. Every change can be undone.
 
