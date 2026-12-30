@@ -121,6 +121,16 @@ cd lightroom-wedding-auto-exposure
 
 셀렉, 리터칭, 전체 보정을 한 앱에서 하려면 Aftershoot를 선택하세요. Aftershoot 정보는 공식 [요금](https://aftershoot.com/pricing/) 및 [도움말](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile) 페이지에서 2026년 12월 27일에 확인했습니다.
 
+## 사진 1,000장 비용
+
+| 도구 | 가격 |
+|---|---|
+| **이 플러그인** | **$0** |
+| [Imagen AI](https://imagen-ai.com/pricing) | $50, 매월 $7 별도 |
+| [Aftershoot Edit](https://aftershoot.com/pricing/) | 월 $30부터 |
+
+2026년 12월 30일에 확인했습니다. Imagen은 사용한 만큼 내며 장당 $0.05입니다. Imagen과 Aftershoot는 전체 보정을 하고, 이 플러그인은 노출과 화이트 밸런스만 맞춥니다.
+
 ## 테스트 현황
 
 | | |

@@ -121,6 +121,16 @@ Am testat Aftershoot și o versiune anterioară a acestui plugin la mai multe nu
 
 Alege Aftershoot dacă vrei selecție, retuș sau editare completă într-o singură aplicație. Datele despre Aftershoot vin din paginile lor de [prețuri](https://aftershoot.com/pricing/) și [ajutor](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile), verificate pe 27 decembrie 2026.
 
+## Cât costă 1.000 de poze
+
+| Unealtă | Preț |
+|---|---|
+| **Pluginul acesta** | **$0** |
+| [Imagen AI](https://imagen-ai.com/pricing) | 50 $, plus 7 $ pe lună |
+| [Aftershoot Edit](https://aftershoot.com/pricing/) | De la 30 $ pe lună |
+
+Verificat pe 30 decembrie 2026. Imagen: plată la utilizare, 0,05 $ pe poză. Imagen și Aftershoot fac o editare completă; pluginul acesta reglează doar expunerea și balansul de alb.
+
 ## Ce s-a testat
 
 | | |

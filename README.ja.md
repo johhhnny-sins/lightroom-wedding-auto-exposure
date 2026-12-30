@@ -121,6 +121,16 @@ cd lightroom-wedding-auto-exposure
 
 セレクト、レタッチ、編集全体を 1 つのアプリで済ませたい場合は Aftershoot が向いています。Aftershoot の情報は公式の[料金](https://aftershoot.com/pricing/)と[ヘルプ](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile)のページによるもので、2026 年 12 月 27 日に確認しました。
 
+## 写真 1,000 枚の費用
+
+| ツール | 価格 |
+|---|---|
+| **このプラグイン** | **$0** |
+| [Imagen AI](https://imagen-ai.com/pricing) | $50、別途月額 $7 |
+| [Aftershoot Edit](https://aftershoot.com/pricing/) | 月額 $30 から |
+
+2026 年 12 月 30 日に確認。Imagen は従量課金で 1 枚 $0.05 です。Imagen と Aftershoot は編集全体を行いますが、このプラグインが調整するのは露出とホワイトバランスだけです。
+
 ## テスト状況
 
 | | |

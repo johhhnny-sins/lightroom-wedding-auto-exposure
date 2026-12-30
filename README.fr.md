@@ -121,6 +121,16 @@ J’ai testé Aftershoot et une version antérieure de ce plug-in sur plusieurs 
 
 Choisissez Aftershoot si vous voulez le tri, la retouche beauté ou une retouche complète dans une seule application. Les informations sur Aftershoot viennent de ses pages de [tarifs](https://aftershoot.com/pricing/) et d’[aide](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile), consultées le 27 décembre 2026.
 
+## Le coût de 1 000 photos
+
+| Outil | Prix |
+|---|---|
+| **Ce plug-in** | **$0** |
+| [Imagen AI](https://imagen-ai.com/pricing) | 50 $, plus 7 $ par mois |
+| [Aftershoot Edit](https://aftershoot.com/pricing/) | À partir de 30 $ par mois |
+
+Vérifié le 30 décembre 2026. Imagen : paiement à l’usage, 0,05 $ par photo. Imagen et Aftershoot font une retouche complète ; ce plug-in règle uniquement l’exposition et la balance des blancs.
+
 ## Ce qui a été testé
 
 | | |

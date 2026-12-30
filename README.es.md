@@ -121,6 +121,16 @@ Probé Aftershoot y una versión anterior de este plug-in en varias bodas. En ex
 
 Elige Aftershoot si quieres selección, retoque o una edición completa en una sola aplicación. Los datos de Aftershoot provienen de sus páginas de [precios](https://aftershoot.com/pricing/) y [ayuda](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile), consultadas el 27 de diciembre de 2026.
 
+## Cuánto cuestan 1.000 fotos
+
+| Herramienta | Precio |
+|---|---|
+| **Este plug-in** | **$0** |
+| [Imagen AI](https://imagen-ai.com/pricing) | $50, más $7 al mes |
+| [Aftershoot Edit](https://aftershoot.com/pricing/) | Desde $30 al mes |
+
+Comprobado el 30 de diciembre de 2026. Imagen: pago por uso, $0.05 por foto. Imagen y Aftershoot hacen una edición completa; este plug-in ajusta solo la exposición y el balance de blancos.
+
 ## Qué se ha probado
 
 | | |

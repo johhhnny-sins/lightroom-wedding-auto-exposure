@@ -121,6 +121,16 @@ I tested Aftershoot and an earlier version of this plug-in on several weddings. 
 
 Choose Aftershoot if you want culling, retouching or a complete edit in one app. Aftershoot details come from its [pricing](https://aftershoot.com/pricing/) and [help](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile) pages, checked on 27 December 2026.
 
+## What 1,000 photos cost
+
+| Tool | Price |
+|---|---|
+| **This plug-in** | **$0** |
+| [Imagen AI](https://imagen-ai.com/pricing) | $50, plus $7 a month |
+| [Aftershoot Edit](https://aftershoot.com/pricing/) | From $30 a month |
+
+Checked on 30 December 2026. Imagen: pay as you go, $0.05 per photo. Imagen and Aftershoot make a complete edit; this plug-in sets only exposure and white balance.
+
 ## What has been tested
 
 | | |

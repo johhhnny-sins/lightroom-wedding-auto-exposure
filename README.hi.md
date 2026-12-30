@@ -121,6 +121,16 @@ cd lightroom-wedding-auto-exposure
 
 अगर आपको एक ही ऐप में चयन, रीटचिंग या पूरी एडिट चाहिए तो Aftershoot चुनें। उसकी जानकारी उसके [कीमत](https://aftershoot.com/pricing/) और [सहायता](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile) पेज से है, 27 दिसंबर 2026 को देखी गई।
 
+## 1,000 फ़ोटो का ख़र्च
+
+| टूल | कीमत |
+|---|---|
+| **यह प्लग-इन** | **$0** |
+| [Imagen AI](https://imagen-ai.com/pricing) | $50, साथ में हर महीने $7 |
+| [Aftershoot Edit](https://aftershoot.com/pricing/) | $30 प्रति माह से |
+
+30 दिसंबर 2026 को जाँचा गया। Imagen: इस्तेमाल के हिसाब से, $0.05 प्रति फ़ोटो। Imagen और Aftershoot पूरी एडिटिंग करते हैं; यह प्लग-इन सिर्फ़ एक्सपोज़र और व्हाइट बैलेंस सेट करता है।
+
 ## क्या जाँचा गया है
 
 | | |

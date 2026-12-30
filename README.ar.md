@@ -130,6 +130,16 @@ cd lightroom-wedding-auto-exposure
 
 اختر Aftershoot إذا أردت الفرز أو التنميق أو تعديلًا كاملًا في تطبيق واحد. معلومات Aftershoot من صفحتي [الأسعار](https://aftershoot.com/pricing/) و[المساعدة](https://support.aftershoot.com/en/articles/9189902-how-to-build-your-first-professional-ai-profile) الرسميتين بتاريخ 27 ديسمبر 2026.
 
+## تكلفة 1,000 صورة
+
+| الأداة | السعر |
+|---|---|
+| **هذه الإضافة** | **$0** |
+| [Imagen AI](https://imagen-ai.com/pricing) | 50$ إضافةً إلى 7$ شهريًا |
+| [Aftershoot Edit](https://aftershoot.com/pricing/) | ابتداءً من 30$ شهريًا |
+
+جرى التحقق في 30 ديسمبر 2026. سعر Imagen حسب الاستخدام: 0.05$ لكل صورة. تجري Imagen وAftershoot تحريرًا كاملًا، بينما تضبط هذه الإضافة التعريض وتوازن الأبيض فقط.
+
 ## ما الذي تم اختباره
 
 | | |
